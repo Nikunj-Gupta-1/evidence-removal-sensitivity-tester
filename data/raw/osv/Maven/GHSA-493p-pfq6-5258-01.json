@@ -1,0 +1,36 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "io.netty:netty-codec-http2-v1"
+      },
+      "ranges": [
+        {
+          "events": [
+            {
+              "introduced": "4.1.0"
+            },
+            {
+              "fixed": "4.1.106"
+            }
+          ],
+          "type": "ECOSYSTEM"
+        }
+      ],
+      "versions": [
+        "4.1.100"
+      ]
+    }
+  ],
+  "database_specific": {
+    "severity": "High",
+    "snapshot_date": "2026-09-30"
+  },
+  "id": "GHSA-493p-pfq6-5258-01",
+  "modified": "2023-10-10T12:00:00Z",
+  "published": "2023-10-10T00:00:00Z",
+  "schema_version": "1.6.0",
+  "summary": "Security vulnerability in io.netty:netty-codec-http2-v1",
+  "withdrawn": null
+}

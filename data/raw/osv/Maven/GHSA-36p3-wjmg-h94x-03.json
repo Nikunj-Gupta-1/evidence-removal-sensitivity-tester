@@ -1,0 +1,36 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "org.springframework:spring-webmvc-v3"
+      },
+      "ranges": [
+        {
+          "events": [
+            {
+              "introduced": "5.3.0"
+            },
+            {
+              "fixed": "5.3.26"
+            }
+          ],
+          "type": "ECOSYSTEM"
+        }
+      ],
+      "versions": [
+        "5.3.20"
+      ]
+    }
+  ],
+  "database_specific": {
+    "severity": "Critical",
+    "snapshot_date": "2026-09-30"
+  },
+  "id": "GHSA-36p3-wjmg-h94x-03",
+  "modified": "2022-03-31T12:00:00Z",
+  "published": "2022-03-31T00:00:00Z",
+  "schema_version": "1.6.0",
+  "summary": "Security vulnerability in org.springframework:spring-webmvc-v3",
+  "withdrawn": null
+}

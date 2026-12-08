@@ -1,0 +1,36 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "urllib3"
+      },
+      "ranges": [
+        {
+          "events": [
+            {
+              "introduced": "1.26.0"
+            },
+            {
+              "fixed": "1.26.18"
+            }
+          ],
+          "type": "ECOSYSTEM"
+        }
+      ],
+      "versions": [
+        "1.26.4"
+      ]
+    }
+  ],
+  "database_specific": {
+    "severity": "High",
+    "snapshot_date": "2026-09-30"
+  },
+  "id": "GHSA-j8r2-6x86-q33q",
+  "modified": "2023-10-17T12:00:00Z",
+  "published": "2023-10-17T00:00:00Z",
+  "schema_version": "1.6.0",
+  "summary": "Security vulnerability in urllib3",
+  "withdrawn": null
+}

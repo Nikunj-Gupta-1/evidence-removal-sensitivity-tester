@@ -1,0 +1,36 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "postcss"
+      },
+      "ranges": [
+        {
+          "events": [
+            {
+              "introduced": "8.0.0"
+            },
+            {
+              "fixed": "8.4.31"
+            }
+          ],
+          "type": "ECOSYSTEM"
+        }
+      ],
+      "versions": [
+        "8.4.29"
+      ]
+    }
+  ],
+  "database_specific": {
+    "severity": "Medium",
+    "snapshot_date": "2026-09-30"
+  },
+  "id": "GHSA-7fh5-64p2-3v2j",
+  "modified": "2023-10-04T12:00:00Z",
+  "published": "2023-10-04T00:00:00Z",
+  "schema_version": "1.6.0",
+  "summary": "Security vulnerability in postcss",
+  "withdrawn": null
+}

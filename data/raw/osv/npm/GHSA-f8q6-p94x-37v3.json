@@ -1,0 +1,36 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "minimatch"
+      },
+      "ranges": [
+        {
+          "events": [
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "fixed": "3.0.5"
+            }
+          ],
+          "type": "ECOSYSTEM"
+        }
+      ],
+      "versions": [
+        "3.0.4"
+      ]
+    }
+  ],
+  "database_specific": {
+    "severity": "High",
+    "snapshot_date": "2026-09-30"
+  },
+  "id": "GHSA-f8q6-p94x-37v3",
+  "modified": "2022-10-18T12:00:00Z",
+  "published": "2022-10-18T00:00:00Z",
+  "schema_version": "1.6.0",
+  "summary": "Security vulnerability in minimatch",
+  "withdrawn": null
+}

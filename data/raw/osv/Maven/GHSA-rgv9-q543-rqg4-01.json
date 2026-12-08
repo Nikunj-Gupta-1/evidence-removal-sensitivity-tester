@@ -1,0 +1,36 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "com.fasterxml.jackson.core:jackson-databind-v1"
+      },
+      "ranges": [
+        {
+          "events": [
+            {
+              "introduced": "2.13.0"
+            },
+            {
+              "fixed": "2.13.4.8"
+            }
+          ],
+          "type": "ECOSYSTEM"
+        }
+      ],
+      "versions": [
+        "2.13.4"
+      ]
+    }
+  ],
+  "database_specific": {
+    "severity": "High",
+    "snapshot_date": "2026-09-30"
+  },
+  "id": "GHSA-rgv9-q543-rqg4-01",
+  "modified": "2022-10-18T12:00:00Z",
+  "published": "2022-10-18T00:00:00Z",
+  "schema_version": "1.6.0",
+  "summary": "Security vulnerability in com.fasterxml.jackson.core:jackson-databind-v1",
+  "withdrawn": null
+}

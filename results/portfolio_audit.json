@@ -1,0 +1,672 @@
+{
+  "projects_root": "<local-workspace-portfolio>",
+  "projects_audited": 20,
+  "total_source_files_indexed": 1475,
+  "total_index_ms": 3432.79,
+  "total_dependencies_parsed": 273,
+  "total_unpinned_dependencies": 52,
+  "total_advisory_matches": 19,
+  "total_gate_blocks": 7,
+  "ecosystems_distribution": {
+    "PyPI": 226,
+    "npm": 25,
+    "SwiftURL": 22
+  },
+  "projects": [
+    {
+      "project": "CCP",
+      "source_files": {
+        "py": 6,
+        "js": 0,
+        "java": 0,
+        "swift": 0
+      },
+      "total_source_files": 6,
+      "index_ms": 73.53,
+      "dependencies_parsed": 1,
+      "unpinned_dependencies": 0,
+      "advisory_matches": 0,
+      "confirmed_affected": 0,
+      "gate_blocks": 0,
+      "ast_reachable_findings": 0,
+      "sample_findings": []
+    },
+    {
+      "project": "CYBER_MultiTool",
+      "source_files": {
+        "py": 12,
+        "js": 0,
+        "java": 0,
+        "swift": 0
+      },
+      "total_source_files": 12,
+      "index_ms": 49.19,
+      "dependencies_parsed": 3,
+      "unpinned_dependencies": 3,
+      "advisory_matches": 1,
+      "confirmed_affected": 0,
+      "gate_blocks": 1,
+      "ast_reachable_findings": 1,
+      "sample_findings": [
+        {
+          "package": "requests",
+          "ecosystem": "PyPI",
+          "advisory_id": "GHSA-9wx4-h78v-vm56",
+          "installed_versions": [],
+          "raw_llm_verdict": "AFFECTED_CONFIRMED",
+          "final_verdict": "INSUFFICIENT_EVIDENCE",
+          "gate_action": "BLOCKED_UNSUPPORTED_CONFIRMATION",
+          "reachability": "REACHABLE_DIRECT"
+        }
+      ]
+    },
+    {
+      "project": "DL PROJECT- NIKUNJ GUPTA 0229",
+      "source_files": {
+        "py": 3,
+        "js": 0,
+        "java": 0,
+        "swift": 0
+      },
+      "total_source_files": 3,
+      "index_ms": 30.15,
+      "dependencies_parsed": 7,
+      "unpinned_dependencies": 7,
+      "advisory_matches": 1,
+      "confirmed_affected": 0,
+      "gate_blocks": 1,
+      "ast_reachable_findings": 1,
+      "sample_findings": [
+        {
+          "package": "requests",
+          "ecosystem": "PyPI",
+          "advisory_id": "GHSA-9wx4-h78v-vm56",
+          "installed_versions": [],
+          "raw_llm_verdict": "AFFECTED_CONFIRMED",
+          "final_verdict": "INSUFFICIENT_EVIDENCE",
+          "gate_action": "BLOCKED_UNSUPPORTED_CONFIRMATION",
+          "reachability": "REACHABLE_DIRECT"
+        }
+      ]
+    },
+    {
+      "project": "Deriv-Interview",
+      "source_files": {
+        "py": 4,
+        "js": 0,
+        "java": 0,
+        "swift": 0
+      },
+      "total_source_files": 4,
+      "index_ms": 47.51,
+      "dependencies_parsed": 3,
+      "unpinned_dependencies": 3,
+      "advisory_matches": 1,
+      "confirmed_affected": 0,
+      "gate_blocks": 1,
+      "ast_reachable_findings": 1,
+      "sample_findings": [
+        {
+          "package": "pydantic",
+          "ecosystem": "PyPI",
+          "advisory_id": "GHSA-7rjr-3q55-vv33",
+          "installed_versions": [],
+          "raw_llm_verdict": "AFFECTED_CONFIRMED",
+          "final_verdict": "INSUFFICIENT_EVIDENCE",
+          "gate_action": "BLOCKED_UNSUPPORTED_CONFIRMATION",
+          "reachability": "REACHABLE_DIRECT"
+        }
+      ]
+    },
+    {
+      "project": "IOT",
+      "source_files": {
+        "py": 715,
+        "js": 1,
+        "java": 0,
+        "swift": 0
+      },
+      "total_source_files": 716,
+      "index_ms": 2239.4,
+      "dependencies_parsed": 12,
+      "unpinned_dependencies": 12,
+      "advisory_matches": 3,
+      "confirmed_affected": 0,
+      "gate_blocks": 3,
+      "ast_reachable_findings": 3,
+      "sample_findings": [
+        {
+          "package": "pydantic",
+          "ecosystem": "PyPI",
+          "advisory_id": "GHSA-7rjr-3q55-vv33",
+          "installed_versions": [],
+          "raw_llm_verdict": "AFFECTED_CONFIRMED",
+          "final_verdict": "INSUFFICIENT_EVIDENCE",
+          "gate_action": "BLOCKED_UNSUPPORTED_CONFIRMATION",
+          "reachability": "REACHABLE_DIRECT"
+        },
+        {
+          "package": "requests",
+          "ecosystem": "PyPI",
+          "advisory_id": "GHSA-9wx4-h78v-vm56",
+          "installed_versions": [],
+          "raw_llm_verdict": "AFFECTED_CONFIRMED",
+          "final_verdict": "INSUFFICIENT_EVIDENCE",
+          "gate_action": "BLOCKED_UNSUPPORTED_CONFIRMATION",
+          "reachability": "REACHABLE_DIRECT"
+        },
+        {
+          "package": "cryptography",
+          "ecosystem": "PyPI",
+          "advisory_id": "GHSA-x4qr-2fvf-3mr5",
+          "installed_versions": [],
+          "raw_llm_verdict": "AFFECTED_CONFIRMED",
+          "final_verdict": "INSUFFICIENT_EVIDENCE",
+          "gate_action": "BLOCKED_UNSUPPORTED_CONFIRMATION",
+          "reachability": "REACHABLE_DIRECT"
+        }
+      ]
+    },
+    {
+      "project": "JAPAN",
+      "source_files": {
+        "py": 162,
+        "js": 0,
+        "java": 0,
+        "swift": 0
+      },
+      "total_source_files": 162,
+      "index_ms": 440.69,
+      "dependencies_parsed": 25,
+      "unpinned_dependencies": 0,
+      "advisory_matches": 1,
+      "confirmed_affected": 0,
+      "gate_blocks": 0,
+      "ast_reachable_findings": 1,
+      "sample_findings": [
+        {
+          "package": "pillow",
+          "ecosystem": "PyPI",
+          "advisory_id": "GHSA-m2vv-5vj5-2hm7",
+          "installed_versions": [
+            "12.3.0"
+          ],
+          "raw_llm_verdict": "NOT_AFFECTED_CONFIRMED",
+          "final_verdict": "NOT_AFFECTED_CONFIRMED",
+          "gate_action": "PASSED",
+          "reachability": "REACHABLE_DIRECT"
+        }
+      ]
+    },
+    {
+      "project": "KEMA - RAG system",
+      "source_files": {
+        "py": 2,
+        "js": 0,
+        "java": 0,
+        "swift": 0
+      },
+      "total_source_files": 2,
+      "index_ms": 50.3,
+      "dependencies_parsed": 10,
+      "unpinned_dependencies": 10,
+      "advisory_matches": 0,
+      "confirmed_affected": 0,
+      "gate_blocks": 0,
+      "ast_reachable_findings": 0,
+      "sample_findings": []
+    },
+    {
+      "project": "LLM PROJECTS",
+      "source_files": {
+        "py": 7,
+        "js": 0,
+        "java": 0,
+        "swift": 0
+      },
+      "total_source_files": 7,
+      "index_ms": 20.35,
+      "dependencies_parsed": 89,
+      "unpinned_dependencies": 1,
+      "advisory_matches": 2,
+      "confirmed_affected": 0,
+      "gate_blocks": 0,
+      "ast_reachable_findings": 0,
+      "sample_findings": [
+        {
+          "package": "jinja2",
+          "ecosystem": "PyPI",
+          "advisory_id": "GHSA-h5c8-rqwp-cp95",
+          "installed_versions": [
+            "3.1.6"
+          ],
+          "raw_llm_verdict": "NOT_AFFECTED_CONFIRMED",
+          "final_verdict": "NOT_AFFECTED_CONFIRMED",
+          "gate_action": "PASSED",
+          "reachability": "DECLARED_ONLY"
+        },
+        {
+          "package": "pyyaml",
+          "ecosystem": "PyPI",
+          "advisory_id": "GHSA-r9hx-vwmv-q579",
+          "installed_versions": [
+            "6.0.3"
+          ],
+          "raw_llm_verdict": "NOT_AFFECTED_CONFIRMED",
+          "final_verdict": "NOT_AFFECTED_CONFIRMED",
+          "gate_action": "PASSED",
+          "reachability": "DECLARED_ONLY"
+        }
+      ]
+    },
+    {
+      "project": "ML-PROJECT",
+      "source_files": {
+        "py": 14,
+        "js": 0,
+        "java": 0,
+        "swift": 0
+      },
+      "total_source_files": 14,
+      "index_ms": 42.4,
+      "dependencies_parsed": 60,
+      "unpinned_dependencies": 0,
+      "advisory_matches": 4,
+      "confirmed_affected": 0,
+      "gate_blocks": 0,
+      "ast_reachable_findings": 0,
+      "sample_findings": [
+        {
+          "package": "pillow",
+          "ecosystem": "PyPI",
+          "advisory_id": "GHSA-m2vv-5vj5-2hm7",
+          "installed_versions": [
+            "11.3.0"
+          ],
+          "raw_llm_verdict": "NOT_AFFECTED_CONFIRMED",
+          "final_verdict": "NOT_AFFECTED_CONFIRMED",
+          "gate_action": "PASSED",
+          "reachability": "DECLARED_ONLY"
+        },
+        {
+          "package": "requests",
+          "ecosystem": "PyPI",
+          "advisory_id": "GHSA-9wx4-h78v-vm56",
+          "installed_versions": [
+            "2.32.5"
+          ],
+          "raw_llm_verdict": "NOT_AFFECTED_CONFIRMED",
+          "final_verdict": "NOT_AFFECTED_CONFIRMED",
+          "gate_action": "PASSED",
+          "reachability": "DECLARED_ONLY"
+        },
+        {
+          "package": "urllib3",
+          "ecosystem": "PyPI",
+          "advisory_id": "GHSA-j8r2-6x86-q33q",
+          "installed_versions": [
+            "2.5.0"
+          ],
+          "raw_llm_verdict": "NOT_AFFECTED_CONFIRMED",
+          "final_verdict": "NOT_AFFECTED_CONFIRMED",
+          "gate_action": "PASSED",
+          "reachability": "DECLARED_ONLY"
+        },
+        {
+          "package": "werkzeug",
+          "ecosystem": "PyPI",
+          "advisory_id": "GHSA-2g68-c3qc-8985",
+          "installed_versions": [
+            "3.1.4"
+          ],
+          "raw_llm_verdict": "NOT_AFFECTED_CONFIRMED",
+          "final_verdict": "NOT_AFFECTED_CONFIRMED",
+          "gate_action": "PASSED",
+          "reachability": "DECLARED_ONLY"
+        }
+      ]
+    },
+    {
+      "project": "Message",
+      "source_files": {
+        "py": 4,
+        "js": 0,
+        "java": 0,
+        "swift": 0
+      },
+      "total_source_files": 4,
+      "index_ms": 32.64,
+      "dependencies_parsed": 4,
+      "unpinned_dependencies": 4,
+      "advisory_matches": 1,
+      "confirmed_affected": 0,
+      "gate_blocks": 1,
+      "ast_reachable_findings": 1,
+      "sample_findings": [
+        {
+          "package": "flask",
+          "ecosystem": "PyPI",
+          "advisory_id": "GHSA-m6xf-fq7q-8743",
+          "installed_versions": [],
+          "raw_llm_verdict": "AFFECTED_CONFIRMED",
+          "final_verdict": "INSUFFICIENT_EVIDENCE",
+          "gate_action": "BLOCKED_UNSUPPORTED_CONFIRMATION",
+          "reachability": "REACHABLE_DIRECT"
+        }
+      ]
+    },
+    {
+      "project": "Scotland yard",
+      "source_files": {
+        "py": 0,
+        "js": 77,
+        "java": 0,
+        "swift": 0
+      },
+      "total_source_files": 77,
+      "index_ms": 47.22,
+      "dependencies_parsed": 25,
+      "unpinned_dependencies": 1,
+      "advisory_matches": 2,
+      "confirmed_affected": 0,
+      "gate_blocks": 0,
+      "ast_reachable_findings": 1,
+      "sample_findings": [
+        {
+          "package": "postcss",
+          "ecosystem": "npm",
+          "advisory_id": "GHSA-7fh5-64p2-3v2j",
+          "installed_versions": [
+            "8.5.3"
+          ],
+          "raw_llm_verdict": "NOT_AFFECTED_CONFIRMED",
+          "final_verdict": "NOT_AFFECTED_CONFIRMED",
+          "gate_action": "PASSED",
+          "reachability": "DECLARED_ONLY"
+        },
+        {
+          "package": "express",
+          "ecosystem": "npm",
+          "advisory_id": "GHSA-rv95-896h-c2vc",
+          "installed_versions": [
+            "4.21.2"
+          ],
+          "raw_llm_verdict": "NOT_AFFECTED_CONFIRMED",
+          "final_verdict": "NOT_AFFECTED_CONFIRMED",
+          "gate_action": "PASSED",
+          "reachability": "REACHABLE_DIRECT"
+        }
+      ]
+    },
+    {
+      "project": "asm-tool",
+      "source_files": {
+        "py": 7,
+        "js": 0,
+        "java": 0,
+        "swift": 0
+      },
+      "total_source_files": 7,
+      "index_ms": 24.7,
+      "dependencies_parsed": 0,
+      "unpinned_dependencies": 0,
+      "advisory_matches": 0,
+      "confirmed_affected": 0,
+      "gate_blocks": 0,
+      "ast_reachable_findings": 0,
+      "sample_findings": []
+    },
+    {
+      "project": "gRPC project",
+      "source_files": {
+        "py": 4,
+        "js": 0,
+        "java": 0,
+        "swift": 0
+      },
+      "total_source_files": 4,
+      "index_ms": 6.02,
+      "dependencies_parsed": 5,
+      "unpinned_dependencies": 0,
+      "advisory_matches": 0,
+      "confirmed_affected": 0,
+      "gate_blocks": 0,
+      "ast_reachable_findings": 0,
+      "sample_findings": []
+    },
+    {
+      "project": "gesture_control",
+      "source_files": {
+        "py": 15,
+        "js": 0,
+        "java": 0,
+        "swift": 0
+      },
+      "total_source_files": 15,
+      "index_ms": 29.74,
+      "dependencies_parsed": 4,
+      "unpinned_dependencies": 4,
+      "advisory_matches": 0,
+      "confirmed_affected": 0,
+      "gate_blocks": 0,
+      "ast_reachable_findings": 0,
+      "sample_findings": []
+    },
+    {
+      "project": "local-agent",
+      "source_files": {
+        "py": 36,
+        "js": 2,
+        "java": 0,
+        "swift": 0
+      },
+      "total_source_files": 38,
+      "index_ms": 168.31,
+      "dependencies_parsed": 1,
+      "unpinned_dependencies": 0,
+      "advisory_matches": 1,
+      "confirmed_affected": 0,
+      "gate_blocks": 0,
+      "ast_reachable_findings": 1,
+      "sample_findings": [
+        {
+          "package": "flask",
+          "ecosystem": "PyPI",
+          "advisory_id": "GHSA-m6xf-fq7q-8743",
+          "installed_versions": [
+            "3.0.3"
+          ],
+          "raw_llm_verdict": "NOT_AFFECTED_CONFIRMED",
+          "final_verdict": "NOT_AFFECTED_CONFIRMED",
+          "gate_action": "PASSED",
+          "reachability": "REACHABLE_DIRECT"
+        }
+      ]
+    },
+    {
+      "project": "miniSOC",
+      "source_files": {
+        "py": 2,
+        "js": 0,
+        "java": 0,
+        "swift": 0
+      },
+      "total_source_files": 2,
+      "index_ms": 16.79,
+      "dependencies_parsed": 0,
+      "unpinned_dependencies": 0,
+      "advisory_matches": 0,
+      "confirmed_affected": 0,
+      "gate_blocks": 0,
+      "ast_reachable_findings": 0,
+      "sample_findings": []
+    },
+    {
+      "project": "nootch-oc",
+      "source_files": {
+        "py": 0,
+        "js": 0,
+        "java": 0,
+        "swift": 388
+      },
+      "total_source_files": 388,
+      "index_ms": 63.92,
+      "dependencies_parsed": 22,
+      "unpinned_dependencies": 5,
+      "advisory_matches": 2,
+      "confirmed_affected": 0,
+      "gate_blocks": 0,
+      "ast_reachable_findings": 1,
+      "sample_findings": [
+        {
+          "package": "github.com/sparkle-project/sparkle",
+          "ecosystem": "SwiftURL",
+          "advisory_id": "GHSA-g3hp-f6mg-559v",
+          "installed_versions": [
+            "2.9.2"
+          ],
+          "raw_llm_verdict": "NOT_AFFECTED_CONFIRMED",
+          "final_verdict": "NOT_AFFECTED_CONFIRMED",
+          "gate_action": "PASSED",
+          "reachability": "REACHABLE_DIRECT"
+        },
+        {
+          "package": "github.com/apple/swift-asn1",
+          "ecosystem": "SwiftURL",
+          "advisory_id": "GHSA-w8xv-rwgf-4fwh",
+          "installed_versions": [
+            "1.7.0"
+          ],
+          "raw_llm_verdict": "NOT_AFFECTED_CONFIRMED",
+          "final_verdict": "NOT_AFFECTED_CONFIRMED",
+          "gate_action": "PASSED",
+          "reachability": "DECLARED_ONLY"
+        }
+      ]
+    },
+    {
+      "project": "port-dashboard",
+      "source_files": {
+        "py": 1,
+        "js": 0,
+        "java": 0,
+        "swift": 0
+      },
+      "total_source_files": 1,
+      "index_ms": 23.26,
+      "dependencies_parsed": 2,
+      "unpinned_dependencies": 2,
+      "advisory_matches": 0,
+      "confirmed_affected": 0,
+      "gate_blocks": 0,
+      "ast_reachable_findings": 0,
+      "sample_findings": []
+    },
+    {
+      "project": "portfolio-website",
+      "source_files": {
+        "py": 1,
+        "js": 9,
+        "java": 0,
+        "swift": 0
+      },
+      "total_source_files": 10,
+      "index_ms": 15.28,
+      "dependencies_parsed": 0,
+      "unpinned_dependencies": 0,
+      "advisory_matches": 0,
+      "confirmed_affected": 0,
+      "gate_blocks": 0,
+      "ast_reachable_findings": 0,
+      "sample_findings": []
+    },
+    {
+      "project": "timetable-app",
+      "source_files": {
+        "py": 3,
+        "js": 0,
+        "java": 0,
+        "swift": 0
+      },
+      "total_source_files": 3,
+      "index_ms": 11.39,
+      "dependencies_parsed": 0,
+      "unpinned_dependencies": 0,
+      "advisory_matches": 0,
+      "confirmed_affected": 0,
+      "gate_blocks": 0,
+      "ast_reachable_findings": 0,
+      "sample_findings": []
+    }
+  ],
+  "cross_language_semantic_traces": [
+    {
+      "package": "requests",
+      "advisory_id": "GHSA-9wx4-h78v-vm56",
+      "code_file": "CYBER_MultiTool/sync_cves.py",
+      "code_line": 14,
+      "is_semantically_exploitable": "UNCERTAIN_NEEDS_REVIEW",
+      "exploit_preconditions": "An affected Requests version must be installed, and the same Session must first access an HTTPS origin with certificate verification disabled and later access that origin expecting verification, while the unverified connection remains eligible for reuse. Exploitation would additionally require an attacker able to intercept or redirect the traffic.",
+      "code_level_mitigation": "Upgrade Requests to 2.32.0 or later. Keep certificate verification enabled and configure a trusted CA bundle where necessary. If unverified requests are unavoidable, isolate them in a separate Session that is never used for verified traffic.",
+      "prosecutor_argument": "The ingestion pipeline imports Requests and is described as fetching data from external sources. If its unseen fetch logic shares a Session between unverified and verified requests to the same origin, the advisory could apply and compromise the integrity of ingested data.",
+      "skeptic_critique": "Line 14 only imports Requests. The snippet does not establish the installed version, Session usage, any verify=False setting, or a later request to the same origin. Review the resolved dependency version and HTTP request call sites before classifying the code as exploitable.",
+      "provider": "openrouter",
+      "model_tag": "openai/gpt-6.2-sol",
+      "latency_ms": 3860.01,
+      "project": "CYBER_MultiTool",
+      "ecosystem": "PyPI",
+      "final_verdict": "INSUFFICIENT_EVIDENCE"
+    },
+    {
+      "package": "requests",
+      "advisory_id": "GHSA-9wx4-h78v-vm56",
+      "code_file": "DL PROJECT- NIKUNJ GUPTA 0229/fetch_here_traffic.py",
+      "code_line": 40,
+      "is_semantically_exploitable": "UNCERTAIN_NEEDS_REVIEW",
+      "exploit_preconditions": "An affected Requests version must be installed, and the same Session must first make an HTTPS request to an origin with effective verification disabled, then reuse the unverified pooled connection for a request to that origin that expects certificate verification. Exploitation additionally requires an attacker able to intercept or redirect the connection.",
+      "code_level_mitigation": "Upgrade Requests to 2.32.0 or later and keep certificate verification enabled. If a legacy integration temporarily requires unverified TLS, isolate it in a dedicated Session that is never used for requests requiring verification.",
+      "prosecutor_argument": "The import establishes that Requests is available to this module. If the unseen traffic-fetching code mixes verified and unverified requests to the same origin in one Session on an affected version, the advisory could apply.",
+      "skeptic_critique": "The snippet shows only an import and a bounding-box helper. It does not establish the installed Requests version, Session creation or reuse, any HTTPS request, or a setting that disables certificate verification. Review the dependency lockfile and request call sites before deciding.",
+      "provider": "openrouter",
+      "model_tag": "openai/gpt-6.2-sol",
+      "latency_ms": 5038.28,
+      "project": "DL PROJECT- NIKUNJ GUPTA 0229",
+      "ecosystem": "PyPI",
+      "final_verdict": "INSUFFICIENT_EVIDENCE"
+    },
+    {
+      "package": "express",
+      "advisory_id": "GHSA-rv95-896h-c2vc",
+      "code_file": "Scotland yard/packages/server/src/index.ts",
+      "code_line": 3,
+      "is_semantically_exploitable": "UNCERTAIN_NEEDS_REVIEW",
+      "exploit_preconditions": "The deployed Express version must be affected, and a reachable handler must pass an attacker-controlled URL to res.location() or res.redirect(). For the advisory-specific allowlist bypass, the application's validation must accept a destination that the client interprets differently after Express encodes it.",
+      "code_level_mitigation": "Verify the deployed version and upgrade to a patched release (4.19.2 or later on the 4.x line, or 5.0.0-beta.3 or later on the 5.x line). Review redirect handlers and prefer mapping user-provided identifiers to fixed, server-defined destinations rather than accepting raw URLs.",
+      "prosecutor_argument": "The Express import identifies a dependency worth reviewing. If the deployed version is affected and a route passes untrusted input to an Express redirect API, the advisory may apply.",
+      "skeptic_critique": "The snippet contains only imports. It does not establish the resolved Express version, a reachable redirect call, attacker control over its destination, or any allowlist behavior. Exploitability cannot be determined from this snippet.",
+      "provider": "openrouter",
+      "model_tag": "openai/gpt-6.2-sol",
+      "latency_ms": 3270.61,
+      "project": "Scotland yard",
+      "ecosystem": "npm",
+      "final_verdict": "NOT_AFFECTED_CONFIRMED"
+    },
+    {
+      "package": "github.com/sparkle-project/sparkle",
+      "advisory_id": "GHSA-g3hp-f6mg-559v",
+      "code_file": "nootch-oc/NotchNook/AppDelegate.swift",
+      "code_line": 10,
+      "is_semantically_exploitable": "UNCERTAIN_NEEDS_REVIEW",
+      "exploit_preconditions": "A shipped build must bundle an affected Sparkle version and use an update path that reaches the vulnerable AppInstaller listener. The snippet confirms a Sparkle integration point for builds without SETAPP_BUILD, but does not establish the bundled version or the runtime update path.",
+      "code_level_mitigation": "Upgrade to a Sparkle release identified as fixed by the advisory and verify the version embedded in the shipped app. If maintaining a fork, require code-signing validation for every new AppInstaller XPC connection, regardless of installation stage.",
+      "prosecutor_argument": "The non-Setapp branch imports Sparkle and declares an SPUStandardUpdaterController. If the shipped app initializes that controller and uses an affected installer, the integration could expose the advisory's vulnerable path.",
+      "skeptic_critique": "An import and a property declaration do not prove that the shipped app embeds an affected version, initializes the updater, or reaches the installer. SETAPP_BUILD excludes the shown integration, but this snippet alone does not prove Sparkle is absent from that build.",
+      "provider": "openrouter",
+      "model_tag": "openai/gpt-6.2-sol",
+      "latency_ms": 4823.94,
+      "project": "nootch-oc",
+      "ecosystem": "SwiftURL",
+      "final_verdict": "NOT_AFFECTED_CONFIRMED"
+    }
+  ]
+}

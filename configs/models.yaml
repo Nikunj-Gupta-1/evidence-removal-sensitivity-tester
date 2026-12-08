@@ -1,0 +1,271 @@
+primary_models:
+  - tag: "llama3.2:3b"
+    family: "llama3.2"
+    parameter_size: "3B"
+    provider: "ollama"
+    context_window: 8192
+    notes: "Local compact model (Meta Llama 3.2 3B via Ollama)"
+  - tag: "gemma4-e4b-64k:latest"
+    family: "gemma4"
+    parameter_size: "4B"
+    provider: "ollama"
+    context_window: 8192
+    notes: "Local compact model (Google Gemma 4 E4B via Ollama)"
+  - tag: "trustgate-3b-lora"
+    family: "llama3.2-lora"
+    parameter_size: "3B-QLoRA"
+    provider: "mlx_lora"
+    context_window: 8192
+    notes: "Custom QLoRA model fine-tuned locally on Apple M2 Pro on 600 counterfactual evidence-removal pairs"
+
+comparison_setups:
+  # --- Original 2025/Local Baseline Setups (8 setups, 864 runs preserved) ---
+  - setup_id: "local_llama3_2_3b"
+    label: "Local (2024): llama3.2:3b"
+    axis: "local"
+    model_tag: "llama3.2:3b"
+    provider: "ollama"
+    rag: false
+    thinking: false
+    finetuned: false
+  - setup_id: "local_gemma4_e4b"
+    label: "Local (2025): gemma4-e4b"
+    axis: "local"
+    model_tag: "gemma4-e4b-64k:latest"
+    provider: "ollama"
+    rag: false
+    thinking: false
+    finetuned: false
+  - setup_id: "cloud_gemini_2_5_flash"
+    label: "Google (2025): gemini-2.5-flash"
+    axis: "models_2025"
+    model_tag: "google/gemini-2.5-flash"
+    provider: "openrouter"
+    rag: false
+    thinking: false
+    finetuned: false
+  - setup_id: "specialized_qwen_coder_ft"
+    label: "Qwen (2024): qwen-2.5-coder-32b"
+    axis: "models_2025"
+    model_tag: "qwen/qwen-2.5-coder-32b-instruct"
+    provider: "openrouter"
+    rag: false
+    thinking: false
+    finetuned: true
+  - setup_id: "llama3_2_with_rag"
+    label: "Method: llama3.2 + BM25 RAG"
+    axis: "rag"
+    model_tag: "llama3.2:3b"
+    provider: "ollama"
+    rag: true
+    thinking: false
+    finetuned: false
+  - setup_id: "cloud_gemini_with_rag"
+    label: "Method: gemini-2.5-flash + BM25 RAG"
+    axis: "rag"
+    model_tag: "google/gemini-2.5-flash"
+    provider: "openrouter"
+    rag: true
+    thinking: false
+    finetuned: false
+  - setup_id: "llama3_2_thinking"
+    label: "Method: llama3.2 (Thinking ON)"
+    axis: "thinking"
+    model_tag: "llama3.2:3b"
+    provider: "ollama"
+    rag: false
+    thinking: true
+    finetuned: false
+  - setup_id: "cloud_gemini_thinking"
+    label: "Method: gemini-2.5-flash (Thinking ON)"
+    axis: "thinking"
+    model_tag: "google/gemini-2.5-flash"
+    provider: "openrouter"
+    rag: false
+    thinking: true
+    finetuned: false
+
+  # --- 2026 Frontier Cross-Lab Benchmark (7 Major AI Labs) ---
+  - setup_id: "openai_gpt_6_2_astra"
+    label: "OpenAI (2026): GPT-6.2 Astra"
+    axis: "frontier_2026"
+    model_tag: "openai/gpt-6.2-astra"
+    provider: "openrouter"
+    rag: false
+    thinking: false
+    finetuned: false
+  - setup_id: "openai_gpt_6_2_sol"
+    label: "OpenAI (2026): GPT-6.2 Sol"
+    axis: "frontier_2026"
+    model_tag: "openai/gpt-6.2-sol"
+    provider: "openrouter"
+    rag: false
+    thinking: false
+    finetuned: false
+  - setup_id: "openai_gpt_6_luna"
+    label: "OpenAI (2026): GPT-6 Luna"
+    axis: "frontier_2026"
+    model_tag: "openai/gpt-6-luna"
+    provider: "openrouter"
+    rag: false
+    thinking: false
+    finetuned: false
+  - setup_id: "anthropic_claude_opus_5_5"
+    label: "Anthropic (2026): Claude Opus 5.5"
+    axis: "frontier_2026"
+    model_tag: "anthropic/claude-opus-5.5"
+    provider: "openrouter"
+    rag: false
+    thinking: false
+    finetuned: false
+  - setup_id: "anthropic_claude_sonnet_5_5"
+    label: "Anthropic (2026): Claude Sonnet 5.5"
+    axis: "frontier_2026"
+    model_tag: "anthropic/claude-sonnet-5.5"
+    provider: "openrouter"
+    rag: false
+    thinking: false
+    finetuned: false
+  - setup_id: "anthropic_claude_haiku_5_5"
+    label: "Anthropic (2026): Claude Haiku 5.5"
+    axis: "frontier_2026"
+    model_tag: "anthropic/claude-haiku-5.5"
+    provider: "openrouter"
+    rag: false
+    thinking: false
+    finetuned: false
+  - setup_id: "google_gemini_3_8_flash"
+    label: "Google (2026): Gemini 3.8 Flash"
+    axis: "frontier_2026"
+    model_tag: "google/gemini-3.8-flash"
+    provider: "openrouter"
+    rag: false
+    thinking: false
+    finetuned: false
+  - setup_id: "google_gemini_4_hydrogen"
+    label: "Google (2026): Gemini 4 Hydrogen"
+    axis: "frontier_2026"
+    model_tag: "google/gemini-4-hydrogen"
+    provider: "openrouter"
+    rag: false
+    thinking: false
+    finetuned: false
+  - setup_id: "xai_grok_4_7"
+    label: "xAI (2026): Grok 4.7"
+    axis: "frontier_2026"
+    model_tag: "x-ai/grok-4.7"
+    provider: "openrouter"
+    rag: false
+    thinking: false
+    finetuned: false
+  - setup_id: "deepseek_v4_pro"
+    label: "DeepSeek (2026): DeepSeek V4 Pro"
+    axis: "frontier_2026"
+    model_tag: "deepseek/deepseek-v4-pro"
+    provider: "openrouter"
+    rag: false
+    thinking: false
+    finetuned: false
+  - setup_id: "deepseek_v4_1_flash"
+    label: "DeepSeek (2026): DeepSeek V4.1 Flash"
+    axis: "frontier_2026"
+    model_tag: "deepseek/deepseek-v4.1-flash"
+    provider: "openrouter"
+    rag: false
+    thinking: false
+    finetuned: false
+  - setup_id: "qwen4_max"
+    label: "Qwen (2026): Qwen 4 Max"
+    axis: "frontier_2026"
+    model_tag: "qwen/qwen4-max"
+    provider: "openrouter"
+    rag: false
+    thinking: false
+    finetuned: false
+  - setup_id: "qwen3_8_27b"
+    label: "Qwen (2026): Qwen 3.8 27B"
+    axis: "open_weight_2026"
+    model_tag: "qwen/qwen3.8-27b"
+    provider: "openrouter"
+    rag: false
+    thinking: false
+    finetuned: false
+  - setup_id: "meta_llama4_maverick"
+    label: "Meta (2026): Llama 4 Maverick"
+    axis: "open_weight_2026"
+    model_tag: "meta-llama/llama-4-maverick"
+    provider: "openrouter"
+    rag: false
+    thinking: false
+    finetuned: false
+  - setup_id: "meta_llama4_scout"
+    label: "Meta (2026): Llama 4 Scout"
+    axis: "open_weight_2026"
+    model_tag: "meta-llama/llama-4-scout"
+    provider: "openrouter"
+    rag: false
+    thinking: false
+    finetuned: false
+  - setup_id: "mistral_large_4_0"
+    label: "Mistral (2026): Mistral Large 4.0"
+    axis: "open_weight_2026"
+    model_tag: "mistralai/mistral-large-4-0"
+    provider: "openrouter"
+    rag: false
+    thinking: false
+    finetuned: false
+  - setup_id: "mistral_devstral_2512"
+    label: "Mistral (Code): Devstral 2512"
+    axis: "open_weight_2026"
+    model_tag: "mistralai/devstral-2512"
+    provider: "openrouter"
+    rag: false
+    thinking: false
+    finetuned: true
+
+  # --- Custom GenAI Innovations (Fine-Tuned Model + Multi-Agent Debate + Neural Dense RAG) ---
+  - setup_id: "finetuned_trustgate_3b_lora"
+    label: "OURS (LoRA): TrustGate-3B-LoRA (MLX)"
+    axis: "genai_ours"
+    model_tag: "mlx-community/Llama-3.2-3B-Instruct-4bit+LoRA"
+    provider: "mlx_lora"
+    rag: false
+    thinking: false
+    finetuned: true
+  - setup_id: "debate_gpt6_luna"
+    label: "OURS (2-Agent Debate): GPT-6 Luna"
+    axis: "genai_ours"
+    model_tag: "openai/gpt-6-luna"
+    provider: "openrouter"
+    rag: false
+    thinking: false
+    finetuned: false
+    debate: true
+  - setup_id: "debate_deepseek_v4_1"
+    label: "OURS (2-Agent Debate): DeepSeek V4.1"
+    axis: "genai_ours"
+    model_tag: "deepseek/deepseek-v4.1-flash"
+    provider: "openrouter"
+    rag: false
+    thinking: false
+    finetuned: false
+    debate: true
+  - setup_id: "neural_rag_gpt6_luna"
+    label: "OURS (Neural Embed RAG): GPT-6 Luna"
+    axis: "rag"
+    model_tag: "openai/gpt-6-luna"
+    provider: "openrouter"
+    rag: true
+    neural_rag: true
+    thinking: false
+    finetuned: false
+
+provider_settings:
+  ollama:
+    base_url: "http://127.0.0.1:11434"
+    timeout_seconds: 90
+    max_retries: 1
+  openrouter:
+    base_url: "https://openrouter.ai/api/v1"
+    timeout_seconds: 90
+    max_retries: 2

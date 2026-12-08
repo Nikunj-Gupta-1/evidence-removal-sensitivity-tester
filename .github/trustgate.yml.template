@@ -1,0 +1,29 @@
+name: TrustGate Security Triage
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  trustgate-triage:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run TrustGate Evidence-Bounded Scan
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: |
+          python -m src.cli scan examples/demo_repo --output-md trustgate_pr_report.md
+          cat trustgate_pr_report.md >> "$GITHUB_STEP_SUMMARY"

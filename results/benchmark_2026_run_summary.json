@@ -1,0 +1,37 @@
+[
+  {
+    "setup_id": "google_gemini_3_8_flash",
+    "status": "DONE",
+    "valid": 105,
+    "total": 108,
+    "cumulative_spend_usd": 5.0472
+  },
+  {
+    "setup_id": "mistral_devstral_2512",
+    "status": "DONE",
+    "valid": 108,
+    "total": 108,
+    "cumulative_spend_usd": 5.0435
+  },
+  {
+    "setup_id": "debate_gpt6_luna",
+    "status": "DONE",
+    "valid": 108,
+    "total": 108,
+    "cumulative_spend_usd": 5.1156
+  },
+  {
+    "setup_id": "debate_deepseek_v4_1",
+    "status": "DONE",
+    "valid": 108,
+    "total": 108,
+    "cumulative_spend_usd": 5.1644
+  },
+  {
+    "setup_id": "neural_rag_gpt6_luna",
+    "status": "DONE",
+    "valid": 108,
+    "total": 108,
+    "cumulative_spend_usd": 5.181
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "org.apache.tomcat.embed:tomcat-embed-core"
+      },
+      "ranges": [
+        {
+          "events": [
+            {
+              "introduced": "10.1.0"
+            },
+            {
+              "fixed": "10.1.19"
+            }
+          ],
+          "type": "ECOSYSTEM"
+        }
+      ],
+      "versions": [
+        "10.1.18"
+      ]
+    }
+  ],
+  "database_specific": {
+    "severity": "High",
+    "snapshot_date": "2026-09-30"
+  },
+  "id": "GHSA-6v67-2wr5-gvf4",
+  "modified": "2024-03-13T12:00:00Z",
+  "published": "2024-03-13T00:00:00Z",
+  "schema_version": "1.6.0",
+  "summary": "Security vulnerability in org.apache.tomcat.embed:tomcat-embed-core",
+  "withdrawn": null
+}

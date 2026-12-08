@@ -1,0 +1,36 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "esbuild-v2"
+      },
+      "ranges": [
+        {
+          "events": [
+            {
+              "introduced": "0.18.0"
+            },
+            {
+              "fixed": "0.25.7"
+            }
+          ],
+          "type": "ECOSYSTEM"
+        }
+      ],
+      "versions": [
+        "0.24.2"
+      ]
+    }
+  ],
+  "database_specific": {
+    "severity": "Medium",
+    "snapshot_date": "2026-09-30"
+  },
+  "id": "GHSA-67mh-4wv8-2f99-02",
+  "modified": "2025-02-10T12:00:00Z",
+  "published": "2025-02-10T00:00:00Z",
+  "schema_version": "1.6.0",
+  "summary": "Security vulnerability in esbuild-v2",
+  "withdrawn": null
+}

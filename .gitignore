@@ -1,0 +1,57 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+build/
+dist/
+
+# Virtual Environment & Secrets
+.venv*/
+env*/
+venv*/
+ENV*/
+*.venv*
+.env
+.env.*
+!.env.example
+secrets.h
+
+# Node modules & packaging
+node_modules/
+**/node_modules/
+*.tsbuildinfo
+vscode-extension/out/**/*.map
+
+# Model weights & large binaries (keep final TrustGate-3B-LoRA adapter)
+models/**/*.safetensors
+!models/trustgate-lora-3b/adapters.safetensors
+*.safetensors
+!models/trustgate-lora-3b/adapters.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Data, caches, and logs
+data/raw/osv/*.zip
+data/raw/osv/*.json
+!data/raw/osv/.gitkeep
+data/processed/osv_neural_embeddings.json
+data/mappings/*.json
+!data/mappings/.gitkeep
+logs/*.log
+logs/*.json
+
+# IDE & OS
+.DS_Store
+~$*
+.vscode/
+.idea/

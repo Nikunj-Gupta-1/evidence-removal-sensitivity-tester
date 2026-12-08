@@ -1,0 +1,36 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "pillow-v1"
+      },
+      "ranges": [
+        {
+          "events": [
+            {
+              "introduced": "9.0.0"
+            },
+            {
+              "fixed": "9.5.6"
+            }
+          ],
+          "type": "ECOSYSTEM"
+        }
+      ],
+      "versions": [
+        "9.4.1"
+      ]
+    }
+  ],
+  "database_specific": {
+    "severity": "High",
+    "snapshot_date": "2026-09-30"
+  },
+  "id": "GHSA-m2vv-5vj5-2hm7-01",
+  "modified": "2023-04-03T12:00:00Z",
+  "published": "2023-04-03T00:00:00Z",
+  "schema_version": "1.6.0",
+  "summary": "Security vulnerability in pillow-v1",
+  "withdrawn": null
+}

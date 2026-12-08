@@ -1,0 +1,36 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "ch.qos.logback:logback-core-v1"
+      },
+      "ranges": [
+        {
+          "events": [
+            {
+              "introduced": "1.4.0"
+            },
+            {
+              "fixed": "1.4.18"
+            }
+          ],
+          "type": "ECOSYSTEM"
+        }
+      ],
+      "versions": [
+        "1.4.12"
+      ]
+    }
+  ],
+  "database_specific": {
+    "severity": "High",
+    "snapshot_date": "2026-09-30"
+  },
+  "id": "GHSA-hmr7-3bd3-7662-01",
+  "modified": "2023-11-29T12:00:00Z",
+  "published": "2023-11-29T00:00:00Z",
+  "schema_version": "1.6.0",
+  "summary": "Security vulnerability in ch.qos.logback:logback-core-v1",
+  "withdrawn": null
+}

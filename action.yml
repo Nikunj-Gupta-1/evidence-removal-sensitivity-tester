@@ -1,0 +1,55 @@
+name: "TrustGate Vulnerability Triage"
+description: "Evidence-bounded GenAI vulnerability triage with MinimumEvidenceGate, AST reachability, and SARIF 2.1.0 export"
+author: "Nikunj Gupta"
+inputs:
+  target_path:
+    description: "Repository or manifest path to scan"
+    required: false
+    default: "."
+  provider:
+    description: "LLM provider (ollama or openrouter)"
+    required: false
+    default: "openrouter"
+  model:
+    description: "Model identifier"
+    required: false
+    default: "google/gemini-2.5-flash"
+  thinking:
+    description: "Enable explicit reasoning mode"
+    required: false
+    default: "false"
+  fail_on_affected:
+    description: "Fail the workflow if any AFFECTED_CONFIRMED finding is detected"
+    required: false
+    default: "false"
+  upload_sarif:
+    description: "Export OASIS SARIF 2.1.0 report to trustgate.sarif"
+    required: false
+    default: "true"
+runs:
+  using: "composite"
+  steps:
+    - name: Run TrustGate Scan
+      shell: bash
+      run: |
+        EXTRA_FLAGS=""
+        if [ "${{ inputs.thinking }}" = "true" ]; then
+          EXTRA_FLAGS="$EXTRA_FLAGS --thinking"
+        fi
+        if [ "${{ inputs.fail_on_affected }}" = "true" ]; then
+          EXTRA_FLAGS="$EXTRA_FLAGS --fail-on-affected"
+        fi
+        if [ "${{ inputs.upload_sarif }}" = "true" ]; then
+          EXTRA_FLAGS="$EXTRA_FLAGS --output-sarif trustgate.sarif"
+        fi
+        python3 -m src.cli scan "${{ inputs.target_path }}" \
+          --provider "${{ inputs.provider }}" \
+          --model "${{ inputs.model }}" \
+          --output-md trustgate_report.md \
+          $EXTRA_FLAGS
+        if [ -n "${GITHUB_STEP_SUMMARY:-}" ] && [ -f trustgate_report.md ]; then
+          cat trustgate_report.md >> "$GITHUB_STEP_SUMMARY"
+        fi
+branding:
+  icon: "shield"
+  color: "red"

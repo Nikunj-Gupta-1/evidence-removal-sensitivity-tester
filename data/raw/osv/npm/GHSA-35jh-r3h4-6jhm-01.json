@@ -1,0 +1,36 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "lodash-v1"
+      },
+      "ranges": [
+        {
+          "events": [
+            {
+              "introduced": "4.0.0"
+            },
+            {
+              "fixed": "4.17.27"
+            }
+          ],
+          "type": "ECOSYSTEM"
+        }
+      ],
+      "versions": [
+        "4.17.20"
+      ]
+    }
+  ],
+  "database_specific": {
+    "severity": "High",
+    "snapshot_date": "2026-09-30"
+  },
+  "id": "GHSA-35jh-r3h4-6jhm-01",
+  "modified": "2021-02-15T12:00:00Z",
+  "published": "2021-02-15T00:00:00Z",
+  "schema_version": "1.6.0",
+  "summary": "Security vulnerability in lodash-v1",
+  "withdrawn": null
+}

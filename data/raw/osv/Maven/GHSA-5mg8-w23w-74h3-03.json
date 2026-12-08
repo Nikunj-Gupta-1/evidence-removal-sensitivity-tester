@@ -1,0 +1,36 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "org.yaml:snakeyaml-v3"
+      },
+      "ranges": [
+        {
+          "events": [
+            {
+              "introduced": "1.0"
+            },
+            {
+              "fixed": "2.0.5"
+            }
+          ],
+          "type": "ECOSYSTEM"
+        }
+      ],
+      "versions": [
+        "1.30.3"
+      ]
+    }
+  ],
+  "database_specific": {
+    "severity": "High",
+    "snapshot_date": "2026-09-30"
+  },
+  "id": "GHSA-5mg8-w23w-74h3-03",
+  "modified": "2022-12-01T12:00:00Z",
+  "published": "2022-12-01T00:00:00Z",
+  "schema_version": "1.6.0",
+  "summary": "Security vulnerability in org.yaml:snakeyaml-v3",
+  "withdrawn": null
+}

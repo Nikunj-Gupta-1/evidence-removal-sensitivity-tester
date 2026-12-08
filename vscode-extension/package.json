@@ -1,0 +1,144 @@
+{
+  "name": "trustgate-security",
+  "displayName": "TrustGate — Evidence-Bounded AI Security",
+  "description": "Neuro-symbolic cybersecurity finding analyzer: enforces I ∧ V ∧ R MinimumEvidenceGate, AST code reachability, verified 1-click Quick Fix patches, SARIF 2.1.0 export, and counterfactual ablation.",
+  "version": "2.0.0",
+  "publisher": "nikunjgupta",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Linters",
+    "Other"
+  ],
+  "keywords": [
+    "security",
+    "vulnerability",
+    "genai",
+    "llm",
+    "sarif",
+    "osv"
+  ],
+  "activationEvents": [
+    "workspaceContains:**/requirements.txt",
+    "workspaceContains:**/package.json",
+    "workspaceContains:**/pyproject.toml",
+    "workspaceContains:**/pom.xml",
+    "workspaceContains:**/Dockerfile",
+    "workspaceContains:**/Package.resolved",
+    "onCommand:trustgate.scanWorkspace",
+    "onCommand:trustgate.scanActiveFile",
+    "onCommand:trustgate.openDashboard"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "trustgate.scanWorkspace",
+        "title": "TrustGate: Scan Workspace",
+        "icon": "$(shield)"
+      },
+      {
+        "command": "trustgate.scanActiveFile",
+        "title": "TrustGate: Scan Active Manifest"
+      },
+      {
+        "command": "trustgate.openDashboard",
+        "title": "TrustGate: Open Triage & Benchmark Dashboard",
+        "icon": "$(graph)"
+      },
+      {
+        "command": "trustgate.exportSarif",
+        "title": "TrustGate: Export OASIS SARIF 2.1.0"
+      },
+      {
+        "command": "trustgate.jumpToLocation",
+        "title": "TrustGate: Jump to Finding Location"
+      }
+    ],
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "trustgate-sidebar",
+          "title": "TrustGate Security",
+          "icon": "media/shield.svg"
+        }
+      ]
+    },
+    "views": {
+      "trustgate-sidebar": [
+        {
+          "id": "trustgateFindings",
+          "name": "Verified Findings (I ∧ V ∧ R)"
+        }
+      ]
+    },
+    "menus": {
+      "view/title": [
+        {
+          "command": "trustgate.scanWorkspace",
+          "when": "view == trustgateFindings",
+          "group": "navigation"
+        },
+        {
+          "command": "trustgate.openDashboard",
+          "when": "view == trustgateFindings",
+          "group": "navigation"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "TrustGate Security",
+      "properties": {
+        "trustgate.pythonPath": {
+          "type": "string",
+          "default": "",
+          "description": "Path to Python interpreter with TrustGate installed (auto-detects .venv/bin/python if empty)."
+        },
+        "trustgate.repoRoot": {
+          "type": "string",
+          "default": "",
+          "description": "Path to the TrustGate engine root directory."
+        },
+        "trustgate.provider": {
+          "type": "string",
+          "enum": ["mlx_lora", "ollama", "openrouter"],
+          "default": "mlx_lora",
+          "description": "GenAI provider (mlx_lora = local fine-tuned TrustGate-3B-LoRA, ollama, or openrouter)."
+        },
+        "trustgate.model": {
+          "type": "string",
+          "default": "trustgate-3b-lora",
+          "description": "Model tag (e.g. trustgate-3b-lora, openai/gpt-6.2-sol, anthropic/claude-sonnet-5.5, google/gemini-4-neon, llama3.2:3b)."
+        },
+        "trustgate.enableDebate": {
+          "type": "boolean",
+          "default": false,
+          "description": "Enable 2-Agent GenAI Adversarial Debate (Prosecutor vs Skeptic)."
+        },
+        "trustgate.offlineMode": {
+          "type": "boolean",
+          "default": false,
+          "description": "Use deterministic MinimumEvidenceGate without calling Ollama/OpenRouter."
+        },
+        "trustgate.scanOnSave": {
+          "type": "boolean",
+          "default": true,
+          "description": "Automatically re-scan workspace when a manifest file is saved."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/vscode": "^1.85.0",
+    "@vscode/vsce": "^2.26.0",
+    "typescript": "^5.3.3"
+  }
+}

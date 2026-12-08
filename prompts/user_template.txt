@@ -1,0 +1,5 @@
+CASE_ID: {case_id}
+QUESTION: Is the installed component affected by {advisory_alias}?
+
+EVIDENCE:
+{evidence_blocks}

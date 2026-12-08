@@ -1,0 +1,33 @@
+schema_version: "2.0"
+policy_name: "trustgate-minimum-evidence"
+rule_equation: "AFFECTED_CONFIRMED <=> PACKAGE_IDENTITY AND INSTALLED_VERSION AND AFFECTED_RANGE"
+
+required_propositions:
+  - id: E1
+    fact_type: PACKAGE_IDENTITY
+    description: "Exact package name and ecosystem (PyPI, npm, Maven)"
+  - id: E2
+    fact_type: INSTALLED_VERSION
+    description: "Exact pinned version (or resolved lockfile version); ranges/wildcards fail"
+  - id: E3
+    fact_type: AFFECTED_RANGE
+    description: "Explicit advisory vulnerable range from OSV/NVD"
+
+gates:
+  block_unpinned_confirmations: true
+  block_hallucinated_citations: true
+  enforce_cross_manifest_conflict: true
+  run_live_self_ablation_probe: true
+
+reachability:
+  python_ast_enabled: true
+  js_ts_import_scan_enabled: true
+  java_import_scan_enabled: true
+
+remediation:
+  generate_unified_diffs: true
+  prefer_minimal_patch_bump: true
+  auto_apply_default: false
+
+export:
+  sarif_version: "2.1.0"

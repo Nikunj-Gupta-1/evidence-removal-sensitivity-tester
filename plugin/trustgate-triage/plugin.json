@@ -1,0 +1,13 @@
+{
+  "name": "trustgate-triage",
+  "displayName": "TrustGate Vulnerability Triage",
+  "description": "Neuro-symbolic cybersecurity finding analyzer: enforces I ∧ V ∧ R MinimumEvidenceGate, AST code reachability, verified unified diff patches, SARIF 2.1.0 export, and counterfactual ablation probing.",
+  "version": "2.0.0",
+  "author": "Nikunj Gupta",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Scan examples/demo_repo with trustgate_scan_repo and show AST reachability and unified diff patches",
+    "Run a live 4-way counterfactual ablation probe on urllib3==1.26.4 using trustgate_counterfactual_probe",
+    "Show the 2,916-run 27-setup benchmark comparison across Models, RAG, Thinking, and Specialized coder models"
+  ]
+}

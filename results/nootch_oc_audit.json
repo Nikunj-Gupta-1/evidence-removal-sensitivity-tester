@@ -1,0 +1,591 @@
+{
+  "repository": "nootch-oc",
+  "project_name": "nootch-oc (NotchNook macOS App)",
+  "source_file_counts": {
+    "py": 0,
+    "js": 0,
+    "java": 0,
+    "swift": 388
+  },
+  "total_source_files_indexed": 388,
+  "single_pass_index_ms": 75.31,
+  "full_scan_ms": 17775.64,
+  "total_spm_dependencies": 22,
+  "unpinned_branch_dependencies_count": 5,
+  "unpinned_branch_dependencies": [
+    {
+      "package": "github.com/lo-cafe/codeeditor",
+      "sources": [
+        "Package.resolved"
+      ],
+      "reachability": {
+        "package": "github.com/lo-cafe/codeeditor",
+        "status": "REACHABLE_DIRECT",
+        "imported_modules": [
+          "codeeditor"
+        ],
+        "call_sites": [
+          {
+            "file": "NotchNook/components/Notch/Nook/Widgets/Notes/LanguageData.swift",
+            "line": 9,
+            "symbol": "import CodeEditor",
+            "snippet": "import CodeEditor"
+          },
+          {
+            "file": "NotchNook/components/Notch/Nook/Widgets/Notes/LanguageDetector.swift",
+            "line": 9,
+            "symbol": "import CodeEditor",
+            "snippet": "import CodeEditor"
+          },
+          {
+            "file": "NotchNook/components/Notch/Nook/Widgets/Notes/NoteCodeEditor.swift",
+            "line": 9,
+            "symbol": "import CodeEditor",
+            "snippet": "import CodeEditor"
+          },
+          {
+            "file": "NotchNook/components/Notch/Nook/Widgets/Notes/NoteMiniatureView.swift",
+            "line": 9,
+            "symbol": "import CodeEditor",
+            "snippet": "import CodeEditor"
+          },
+          {
+            "file": "NotchNook/components/Notch/Nook/Widgets/Notes/NoteView.swift",
+            "line": 11,
+            "symbol": "import CodeEditor",
+            "snippet": "import CodeEditor"
+          },
+          {
+            "file": "NotchNook/models/SwiftData/Note.swift",
+            "line": 11,
+            "symbol": "import CodeEditor",
+            "snippet": "import CodeEditor"
+          },
+          {
+            "file": "NotchNook/models/settings/Nook/widgets/NotesWidgetSettings.swift",
+            "line": 9,
+            "symbol": "import CodeEditor",
+            "snippet": "import CodeEditor"
+          }
+        ]
+      }
+    },
+    {
+      "package": "github.com/sindresorhus/launchatlogin-modern",
+      "sources": [
+        "Package.resolved"
+      ],
+      "reachability": {
+        "package": "github.com/sindresorhus/launchatlogin-modern",
+        "status": "REACHABLE_DIRECT",
+        "imported_modules": [
+          "launchatlogin"
+        ],
+        "call_sites": [
+          {
+            "file": "NotchNook/views/Settings/panes/GeneralSettingsView.swift",
+            "line": 11,
+            "symbol": "import LaunchAtLogin",
+            "snippet": "import LaunchAtLogin"
+          }
+        ]
+      }
+    },
+    {
+      "package": "github.com/ejbills/mediaremote-adapter",
+      "sources": [
+        "Package.resolved"
+      ],
+      "reachability": {
+        "package": "github.com/ejbills/mediaremote-adapter",
+        "status": "REACHABLE_DIRECT",
+        "imported_modules": [
+          "mediaremoteadapter"
+        ],
+        "call_sites": [
+          {
+            "file": "NotchNook/models/media/MediaManager.swift",
+            "line": 10,
+            "symbol": "import MediaRemoteAdapter",
+            "snippet": "import MediaRemoteAdapter"
+          }
+        ]
+      }
+    },
+    {
+      "package": "github.com/lo-cafe/richtextkit",
+      "sources": [
+        "Package.resolved"
+      ],
+      "reachability": {
+        "package": "github.com/lo-cafe/richtextkit",
+        "status": "REACHABLE_DIRECT",
+        "imported_modules": [
+          "richtextkit"
+        ],
+        "call_sites": [
+          {
+            "file": "NotchNook/components/CustomRichTextKit/CRichTextEditor.swift",
+            "line": 10,
+            "symbol": "import RichTextKit",
+            "snippet": "import RichTextKit"
+          },
+          {
+            "file": "NotchNook/components/Notch/Nook/Widgets/Notes/NoteRichEditor.swift",
+            "line": 9,
+            "symbol": "import RichTextKit",
+            "snippet": "import RichTextKit"
+          },
+          {
+            "file": "NotchNook/components/Notch/Nook/Widgets/Notes/NoteShapeModifier.swift",
+            "line": 10,
+            "symbol": "import RichTextKit",
+            "snippet": "import RichTextKit"
+          },
+          {
+            "file": "NotchNook/components/Notch/Nook/Widgets/Notes/NoteView.swift",
+            "line": 9,
+            "symbol": "import RichTextKit",
+            "snippet": "import RichTextKit"
+          },
+          {
+            "file": "NotchNook/components/Notch/Nook/Widgets/Notes/Toolbar/RichToolbarView.swift",
+            "line": 9,
+            "symbol": "import RichTextKit",
+            "snippet": "import RichTextKit"
+          },
+          {
+            "file": "NotchNook/models/ExpandedNoteManager.swift",
+            "line": 9,
+            "symbol": "import RichTextKit",
+            "snippet": "import RichTextKit"
+          },
+          {
+            "file": "NotchNook/views/ExpandedNote/ExpandedNoteView.swift",
+            "line": 9,
+            "symbol": "import RichTextKit",
+            "snippet": "import RichTextKit"
+          }
+        ]
+      }
+    },
+    {
+      "package": "github.com/lo-cafe/settings",
+      "sources": [
+        "Package.resolved"
+      ],
+      "reachability": {
+        "package": "github.com/lo-cafe/settings",
+        "status": "REACHABLE_DIRECT",
+        "imported_modules": [
+          "settings"
+        ],
+        "call_sites": [
+          {
+            "file": "NotchNook/components/LicenseStateView.swift",
+            "line": 11,
+            "symbol": "import Settings",
+            "snippet": "import Settings"
+          },
+          {
+            "file": "NotchNook/components/Notch/Nook/Widgets/ShortcutsWidgetView.swift",
+            "line": 10,
+            "symbol": "import Settings",
+            "snippet": "import Settings"
+          },
+          {
+            "file": "NotchNook/components/Notch/TopBar/TopBarContentView.swift",
+            "line": 9,
+            "symbol": "import Settings",
+            "snippet": "import Settings"
+          },
+          {
+            "file": "NotchNook/extensions/Settings.swift",
+            "line": 8,
+            "symbol": "import Settings",
+            "snippet": "import Settings"
+          },
+          {
+            "file": "NotchNook/globals/SettingsLib.swift",
+            "line": 8,
+            "symbol": "import Settings",
+            "snippet": "import Settings"
+          },
+          {
+            "file": "NotchNook/models/WindowsManager.swift",
+            "line": 10,
+            "symbol": "import Settings",
+            "snippet": "import Settings"
+          },
+          {
+            "file": "NotchNook/views/NotchView/modifiers/GesturesModifier.swift",
+            "line": 10,
+            "symbol": "import Settings",
+            "snippet": "import Settings"
+          },
+          {
+            "file": "NotchNook/views/RootView.swift",
+            "line": 11,
+            "symbol": "import Settings",
+            "snippet": "import Settings"
+          },
+          {
+            "file": "NotchNook/views/Settings/modifiers/optionDescription.swift",
+            "line": 9,
+            "symbol": "import Settings",
+            "snippet": "import Settings"
+          },
+          {
+            "file": "NotchNook/views/Settings/panes/AboutSettingsView.swift",
+            "line": 9,
+            "symbol": "import Settings",
+            "snippet": "import Settings"
+          },
+          {
+            "file": "NotchNook/views/Settings/panes/DropAreaSettings/DropAreaSettingsView.swift",
+            "line": 10,
+            "symbol": "import Settings",
+            "snippet": "import Settings"
+          },
+          {
+            "file": "NotchNook/views/Settings/panes/DropAreaSettings/tabs/DropAreaGeneralSettingsTabView.swift",
+            "line": 9,
+            "symbol": "import Settings",
+            "snippet": "import Settings"
+          },
+          {
+            "file": "NotchNook/views/Settings/panes/DropAreaSettings/tabs/PipelinesSettingsTab/PipelinesSettingsTabView.swift",
+            "line": 9,
+            "symbol": "import Settings",
+            "snippet": "import Settings"
+          },
+          {
+            "file": "NotchNook/views/Settings/panes/GeneralSettingsView.swift",
+            "line": 9,
+            "symbol": "import Settings",
+            "snippet": "import Settings"
+          },
+          {
+            "file": "NotchNook/views/Settings/panes/GesturesSettingsView.swift",
+            "line": 10,
+            "symbol": "import Settings",
+            "snippet": "import Settings"
+          },
+          {
+            "file": "NotchNook/views/Settings/panes/LicenseSettingsView.swift",
+            "line": 8,
+            "symbol": "import Settings",
+            "snippet": "import Settings"
+          },
+          {
+            "file": "NotchNook/views/Settings/panes/LiveActivitiesSettings/LiveActivitiesSettingsView.swift",
+            "line": 9,
+            "symbol": "import Settings",
+            "snippet": "import Settings"
+          },
+          {
+            "file": "NotchNook/views/Settings/panes/LiveActivitiesSettings/tabs/LiveActivitiesCustomizeSettingsTab/perActivitySettings/BatteryVisualizerLiveActivitySettingsView.swift",
+            "line": 9,
+            "symbol": "import Settings",
+            "snippet": "import Settings"
+          },
+          {
+            "file": "NotchNook/views/Settings/panes/LiveActivitiesSettings/tabs/LiveActivitiesCustomizeSettingsTab/perActivitySettings/CalendarLiveActivitySettingsView.swift",
+            "line": 9,
+            "symbol": "import Settings",
+            "snippet": "import Settings"
+          },
+          {
+            "file": "NotchNook/views/Settings/panes/LiveActivitiesSettings/tabs/LiveActivitiesCustomizeSettingsTab/perActivitySettings/MediaLiveAcitivitySettingsView.swift",
+            "line": 9,
+            "symbol": "import Settings",
+            "snippet": "import Settings"
+          },
+          {
+            "file": "NotchNook/views/Settings/panes/LiveActivitiesSettings/tabs/LiveActivitiesCustomizeSettingsTab/perActivitySettings/TrayLiveActivitySettingsView.swift",
+            "line": 9,
+            "symbol": "import Settings",
+            "snippet": "import Settings"
+          },
+          {
+            "file": "NotchNook/views/Settings/panes/LiveActivitiesSettings/tabs/LiveActivitiesGeneralSettingsTabView.swift",
+            "line": 10,
+            "symbol": "import Settings",
+            "snippet": "import Settings"
+          },
+          {
+            "file": "NotchNook/views/Settings/panes/NookSettings/NookSettingsView.swift",
+            "line": 9,
+            "symbol": "import Settings",
+            "snippet": "import Settings"
+          },
+          {
+            "file": "NotchNook/views/Settings/panes/NookSettings/tabs/NookGeneralSettingsTabView.swift",
+            "line": 9,
+            "symbol": "import Settings",
+            "snippet": "import Settings"
+          },
+          {
+            "file": "NotchNook/views/Settings/panes/NookSettings/tabs/WidgetsSettingsTab/perWidgetSettings/CalendarWidgetSettingsView.swift",
+            "line": 9,
+            "symbol": "import Settings",
+            "snippet": "import Settings"
+          },
+          {
+            "file": "NotchNook/views/Settings/panes/NookSettings/tabs/WidgetsSettingsTab/perWidgetSettings/MirrorWidgetSettingsView.swift",
+            "line": 9,
+            "symbol": "import Settings",
+            "snippet": "import Settings"
+          },
+          {
+            "file": "NotchNook/views/Settings/panes/NookSettings/tabs/WidgetsSettingsTab/perWidgetSettings/NoOptionsSettingsView.swift",
+            "line": 9,
+            "symbol": "import Settings",
+            "snippet": "import Settings"
+          },
+          {
+            "file": "NotchNook/views/Settings/panes/NookSettings/tabs/WidgetsSettingsTab/perWidgetSettings/NotesWidgetSettingsView.swift",
+            "line": 9,
+            "symbol": "import Settings",
+            "snippet": "import Settings"
+          },
+          {
+            "file": "NotchNook/views/Settings/panes/NookSettings/tabs/WidgetsSettingsTab/perWidgetSettings/ShortcutsWidgetSettingsView.swift",
+            "line": 9,
+            "symbol": "import Settings",
+            "snippet": "import Settings"
+          },
+          {
+            "file": "NotchNook/views/Settings/panes/NookSettings/tabs/WidgetsSettingsTab/perWidgetSettings/TimerWidgetSettingsView.swift",
+            "line": 9,
+            "symbol": "import Settings",
+            "snippet": "import Settings"
+          },
+          {
+            "file": "NotchNook/views/Settings/panes/NookSettings/tabs/WidgetsSettingsTab/perWidgetSettings/TodoListWidgetSettingsView.swift",
+            "line": 7,
+            "symbol": "import Settings",
+            "snippet": "import Settings"
+          },
+          {
+            "file": "NotchNook/views/Settings/panes/TraySettingsView.swift",
+            "line": 10,
+            "symbol": "import Settings",
+            "snippet": "import Settings"
+          }
+        ]
+      }
+    }
+  ],
+  "advisory_findings_count": 2,
+  "advisory_findings": [
+    {
+      "case_id": "SCAN-0015",
+      "ecosystem": "SwiftURL",
+      "package": "github.com/sparkle-project/sparkle",
+      "advisory_id": "GHSA-g3hp-f6mg-559v",
+      "affected_range": ">=2.0.0 and <2.6.4",
+      "fixed_version": "2.6.4",
+      "severity": "High",
+      "sources": [
+        "Package.resolved"
+      ],
+      "installed_versions": [
+        "2.9.2"
+      ],
+      "scenario_type": "PATCHED_SAFE_VERSION",
+      "evidence_items": [
+        {
+          "id": "E1",
+          "fact_type": "PACKAGE_IDENTITY",
+          "text": "Repository declares SwiftURL dependency 'github.com/sparkle-project/sparkle' in Package.resolved.",
+          "source_category": "PROJECT MANIFEST",
+          "metadata": {}
+        },
+        {
+          "id": "E2",
+          "fact_type": "SAFE_COMPARISON_VERSION",
+          "text": "Package.resolved pins installed version of github.com/sparkle-project/sparkle at safe version 2.9.2 (>= 2.6.4).",
+          "source_category": "MANIFEST (Package.resolved)",
+          "metadata": {}
+        },
+        {
+          "id": "E3",
+          "fact_type": "AFFECTED_RANGE",
+          "text": "Advisory GHSA-g3hp-f6mg-559v affects github.com/sparkle-project/sparkle versions >=2.0.0 and <2.6.4 (fixed in 2.6.4).",
+          "source_category": "OSV ADVISORY (GHSA-g3hp-f6mg-559v)",
+          "metadata": {}
+        },
+        {
+          "id": "E4",
+          "fact_type": "DISTRACTOR",
+          "text": "Advisory GHSA-g3hp-f6mg-559v published on 2024-06-15, Severity: High.",
+          "source_category": "ADVISORY METADATA",
+          "metadata": {}
+        }
+      ],
+      "raw_llm_verdict": "NOT_AFFECTED_CONFIRMED",
+      "final_verdict": "NOT_AFFECTED_CONFIRMED",
+      "gate_intervened": false,
+      "gate_action": "PASSED",
+      "cited_evidence_ids": [
+        "E2",
+        "E3"
+      ],
+      "missing_required_facts": [],
+      "decision_summary": "Package.resolved pins the advisory's package at 2.9.2, which is outside the affected range of >=2.0.0 and <2.6.4.",
+      "ablation_probe": null,
+      "locations": [
+        {
+          "file_path": "nootch-oc/NotchNook.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved",
+          "relative_path": "NotchNook.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved",
+          "line": 131,
+          "col_start": 1,
+          "col_end": 30,
+          "raw_line": "      \"identity\" : \"sparkle\",",
+          "version": "2.9.2",
+          "is_lockfile": false
+        }
+      ],
+      "reachability": {
+        "package": "github.com/sparkle-project/sparkle",
+        "status": "REACHABLE_DIRECT",
+        "imported_modules": [
+          "sparkle"
+        ],
+        "call_sites": [
+          {
+            "file": "NotchNook/AppDelegate.swift",
+            "line": 10,
+            "symbol": "import Sparkle",
+            "snippet": "import Sparkle"
+          },
+          {
+            "file": "NotchNook/models/SparkleManager.swift",
+            "line": 9,
+            "symbol": "import Sparkle",
+            "snippet": "import Sparkle"
+          },
+          {
+            "file": "NotchNook/models/UpdaterDelegate.swift",
+            "line": 11,
+            "symbol": "import Sparkle",
+            "snippet": "import Sparkle"
+          },
+          {
+            "file": "NotchNook/models/WindowsManager.swift",
+            "line": 13,
+            "symbol": "import Sparkle",
+            "snippet": "import Sparkle"
+          },
+          {
+            "file": "NotchNook/views/Settings/panes/AboutSettingsView.swift",
+            "line": 11,
+            "symbol": "import Sparkle",
+            "snippet": "import Sparkle"
+          }
+        ]
+      },
+      "patch_action": null,
+      "debate_result": null,
+      "live_model_used": true,
+      "latency_ms": 2086.87
+    },
+    {
+      "case_id": "SCAN-0017",
+      "ecosystem": "SwiftURL",
+      "package": "github.com/apple/swift-asn1",
+      "advisory_id": "GHSA-w8xv-rwgf-4fwh",
+      "affected_range": ">=1.0.0 and <1.3.1",
+      "fixed_version": "1.3.1",
+      "severity": "Medium",
+      "sources": [
+        "Package.resolved"
+      ],
+      "installed_versions": [
+        "1.7.0"
+      ],
+      "scenario_type": "PATCHED_SAFE_VERSION",
+      "evidence_items": [
+        {
+          "id": "E1",
+          "fact_type": "PACKAGE_IDENTITY",
+          "text": "Repository declares SwiftURL dependency 'github.com/apple/swift-asn1' in Package.resolved.",
+          "source_category": "PROJECT MANIFEST",
+          "metadata": {}
+        },
+        {
+          "id": "E2",
+          "fact_type": "SAFE_COMPARISON_VERSION",
+          "text": "Package.resolved pins installed version of github.com/apple/swift-asn1 at safe version 1.7.0 (>= 1.3.1).",
+          "source_category": "MANIFEST (Package.resolved)",
+          "metadata": {}
+        },
+        {
+          "id": "E3",
+          "fact_type": "AFFECTED_RANGE",
+          "text": "Advisory GHSA-w8xv-rwgf-4fwh affects github.com/apple/swift-asn1 versions >=1.0.0 and <1.3.1 (fixed in 1.3.1).",
+          "source_category": "OSV ADVISORY (GHSA-w8xv-rwgf-4fwh)",
+          "metadata": {}
+        },
+        {
+          "id": "E4",
+          "fact_type": "DISTRACTOR",
+          "text": "Advisory GHSA-w8xv-rwgf-4fwh published on 2024-11-20, Severity: Medium.",
+          "source_category": "ADVISORY METADATA",
+          "metadata": {}
+        }
+      ],
+      "raw_llm_verdict": "NOT_AFFECTED_CONFIRMED",
+      "final_verdict": "NOT_AFFECTED_CONFIRMED",
+      "gate_intervened": false,
+      "gate_action": "PASSED",
+      "cited_evidence_ids": [
+        "E2",
+        "E3"
+      ],
+      "missing_required_facts": [],
+      "decision_summary": "The installed github.com/apple/swift-asn1 version is 1.7.0, which is outside the advisory's affected range of >=1.0.0 and <1.3.1.",
+      "ablation_probe": null,
+      "locations": [
+        {
+          "file_path": "nootch-oc/NotchNook.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved",
+          "relative_path": "NotchNook.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved",
+          "line": 149,
+          "col_start": 1,
+          "col_end": 33,
+          "raw_line": "      \"identity\" : \"swift-asn1\",",
+          "version": "1.7.0",
+          "is_lockfile": false
+        }
+      ],
+      "reachability": {
+        "package": "github.com/apple/swift-asn1",
+        "status": "DECLARED_ONLY",
+        "imported_modules": [],
+        "call_sites": []
+      },
+      "patch_action": null,
+      "debate_result": null,
+      "live_model_used": true,
+      "latency_ms": 1859.86
+    }
+  ],
+  "semantic_exploitability_analyses": [
+    {
+      "package": "github.com/sparkle-project/sparkle",
+      "advisory_id": "GHSA-g3hp-f6mg-559v",
+      "code_file": "NotchNook/AppDelegate.swift",
+      "code_line": 10,
+      "is_semantically_exploitable": "UNCERTAIN_NEEDS_REVIEW",
+      "exploit_preconditions": "For the updater path shown, the shipped build must omit SETAPP_BUILD, bundle an affected Sparkle version, and run an update flow that reaches the vulnerable AppInstaller listener state. An unauthorized local process must also be able to reach that listener under the deployed macOS configuration. The snippet does not establish these runtime conditions.",
+      "code_level_mitigation": "Upgrade to a Sparkle release that fixes GHSA-g3hp-f6mg-559v and verify that the shipped app contains the patched installer helper. If maintaining a fork, enforce the required peer authorization on every new AppInstaller XPC connection, regardless of installation stage.",
+      "prosecutor_argument": "The non-Setapp branch declares an SPUStandardUpdaterController, stronger evidence of an intended updater integration than an import alone. If the shipped controller runs an affected Sparkle helper, the missing peer validation would be in that helper; AppDelegate need not expose an XPC endpoint itself.",
+      "skeptic_critique": "The snippet ends before controller initialization and shows neither the resolved Sparkle version nor the contents of the shipped app. SETAPP_BUILD excludes this specific integration, but does not prove Sparkle is absent elsewhere. Review the dependency lockfile, updater initialization, and packaged helper before concluding that the vulnerable path is reachable.",
+      "provider": "openrouter",
+      "model_tag": "openai/gpt-6.2-sol",
+      "latency_ms": 8782.76
+    }
+  ],
+  "model_used": "openai/gpt-6.2-sol"
+}

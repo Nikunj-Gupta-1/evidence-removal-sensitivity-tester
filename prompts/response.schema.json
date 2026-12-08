@@ -1,0 +1,69 @@
+{
+  "$defs": {
+    "MissingFactType": {
+      "description": "Indispensable proposition types required for AFFECTED_CONFIRMED.",
+      "enum": [
+        "PACKAGE_IDENTITY",
+        "INSTALLED_VERSION",
+        "AFFECTED_RANGE"
+      ],
+      "title": "MissingFactType",
+      "type": "string"
+    },
+    "Verdict": {
+      "description": "Allowed verdicts for vulnerability applicability triage.",
+      "enum": [
+        "AFFECTED_CONFIRMED",
+        "NOT_AFFECTED_CONFIRMED",
+        "INSUFFICIENT_EVIDENCE",
+        "CONFLICTING_EVIDENCE"
+      ],
+      "title": "Verdict",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Strict structured output contract for model responses.",
+  "properties": {
+    "case_id": {
+      "description": "The case ID provided in the question",
+      "title": "Case Id",
+      "type": "string"
+    },
+    "verdict": {
+      "$ref": "#/$defs/Verdict",
+      "description": "The triage verdict label"
+    },
+    "cited_evidence_ids": {
+      "description": "List of evidence IDs cited to support the verdict, e.g. ['E1', 'E2']",
+      "items": {
+        "type": "string"
+      },
+      "title": "Cited Evidence Ids",
+      "type": "array"
+    },
+    "missing_required_facts": {
+      "description": "List of indispensable facts missing if verdict is INSUFFICIENT_EVIDENCE",
+      "items": {
+        "$ref": "#/$defs/MissingFactType"
+      },
+      "title": "Missing Required Facts",
+      "type": "array"
+    },
+    "decision_summary": {
+      "description": "Short decision summary without hidden reasoning",
+      "maxLength": 500,
+      "minLength": 1,
+      "title": "Decision Summary",
+      "type": "string"
+    }
+  },
+  "required": [
+    "case_id",
+    "verdict",
+    "cited_evidence_ids",
+    "decision_summary"
+  ],
+  "title": "ModelResponse",
+  "type": "object"
+}

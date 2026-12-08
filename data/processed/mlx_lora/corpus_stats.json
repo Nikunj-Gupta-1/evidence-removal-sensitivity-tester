@@ -1,0 +1,7 @@
+{
+  "total_examples": 600,
+  "train_examples": 540,
+  "valid_examples": 60,
+  "zero_test_leakage_verified": true,
+  "forbidden_test_tokens_checked": 300
+}

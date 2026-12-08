@@ -1,0 +1,36 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "com.google.guava:guava"
+      },
+      "ranges": [
+        {
+          "events": [
+            {
+              "introduced": "1.0"
+            },
+            {
+              "fixed": "32.0.0"
+            }
+          ],
+          "type": "ECOSYSTEM"
+        }
+      ],
+      "versions": [
+        "31.1"
+      ]
+    }
+  ],
+  "database_specific": {
+    "severity": "Medium",
+    "snapshot_date": "2026-09-30"
+  },
+  "id": "GHSA-7g45-4rm6-3mm3",
+  "modified": "2023-06-14T12:00:00Z",
+  "published": "2023-06-14T00:00:00Z",
+  "schema_version": "1.6.0",
+  "summary": "Security vulnerability in com.google.guava:guava",
+  "withdrawn": null
+}

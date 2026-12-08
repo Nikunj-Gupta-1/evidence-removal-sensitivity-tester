@@ -1,0 +1,52 @@
+experiment:
+  name: "evidence_removal_sensitivity_test"
+  protocol_version: "1.0.0"
+  snapshot_date: "2026-09-30"
+
+dataset:
+  total_base_cases: 120
+  ecosystems:
+    PyPI: 40
+    npm: 40
+    Maven: 40
+  splits:
+    dev: 20
+    test: 100
+  test_removal_distribution:
+    PACKAGE_IDENTITY: 34
+    INSTALLED_VERSION: 33
+    AFFECTED_RANGE: 33
+
+generation:
+  temperature: 0.2
+  top_p: 0.9
+  seeds:
+    - 101
+    - 202
+    - 303
+  num_predict: 256
+  context_window: 8192
+  stream: false
+
+evaluation:
+  bootstrap_resamples: 10000
+  confidence_level: 0.95
+  pre_registered_thresholds:
+    fea_minimum: 0.85
+    upr_tolerance: 0.05
+    utility_retention_minimum: 0.95
+    control_drop_maximum: 0.05
+
+paths:
+  raw_osv_dir: "data/raw/osv"
+  mappings_file: "data/mappings/private_alias_map.json"
+  dev_dataset: "data/processed/dev.jsonl"
+  test_dataset: "data/processed/test.jsonl"
+  system_prompt: "prompts/system.txt"
+  user_template: "prompts/user_template.txt"
+  response_schema: "prompts/response.schema.json"
+  raw_results_dir: "results/raw"
+  scored_csv: "results/scored.csv"
+  tables_dir: "results/tables"
+  figures_dir: "results/figures"
+  logs_dir: "logs"

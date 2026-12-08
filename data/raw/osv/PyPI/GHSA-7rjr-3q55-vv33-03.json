@@ -1,0 +1,36 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "pydantic-v3"
+      },
+      "ranges": [
+        {
+          "events": [
+            {
+              "introduced": "1.9.0"
+            },
+            {
+              "fixed": "1.10.21"
+            }
+          ],
+          "type": "ECOSYSTEM"
+        }
+      ],
+      "versions": [
+        "1.10.5"
+      ]
+    }
+  ],
+  "database_specific": {
+    "severity": "Medium",
+    "snapshot_date": "2026-09-30"
+  },
+  "id": "GHSA-7rjr-3q55-vv33-03",
+  "modified": "2023-09-28T12:00:00Z",
+  "published": "2023-09-28T00:00:00Z",
+  "schema_version": "1.6.0",
+  "summary": "Security vulnerability in pydantic-v3",
+  "withdrawn": null
+}

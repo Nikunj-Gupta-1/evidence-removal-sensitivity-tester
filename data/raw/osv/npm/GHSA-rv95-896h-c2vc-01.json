@@ -1,0 +1,36 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "express-v1"
+      },
+      "ranges": [
+        {
+          "events": [
+            {
+              "introduced": "4.0.0"
+            },
+            {
+              "fixed": "4.19.8"
+            }
+          ],
+          "type": "ECOSYSTEM"
+        }
+      ],
+      "versions": [
+        "4.18.3"
+      ]
+    }
+  ],
+  "database_specific": {
+    "severity": "Medium",
+    "snapshot_date": "2026-09-30"
+  },
+  "id": "GHSA-rv95-896h-c2vc-01",
+  "modified": "2024-03-25T12:00:00Z",
+  "published": "2024-03-25T00:00:00Z",
+  "schema_version": "1.6.0",
+  "summary": "Security vulnerability in express-v1",
+  "withdrawn": null
+}

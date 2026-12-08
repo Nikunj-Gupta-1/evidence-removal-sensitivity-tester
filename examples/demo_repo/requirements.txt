@@ -1,0 +1,5 @@
+# Sample Enterprise Microservice Dependencies (Demo Repo for TrustGate)
+urllib3==1.26.4          # 1. Vulnerable pinned version (< 1.26.18) -> AFFECTED_CONFIRMED
+requests                 # 2. Unpinned version! Missing INSTALLED_VERSION -> Gate blocks false alarm -> INSUFFICIENT_EVIDENCE
+cryptography==39.0.1     # 3. Already patched version (>= 39.0.1) -> NOT_AFFECTED_CONFIRMED
+flask==2.2.2             # 4. Conflicts with Dockerfile (which pins flask==2.2.5) -> CONFLICTING_EVIDENCE

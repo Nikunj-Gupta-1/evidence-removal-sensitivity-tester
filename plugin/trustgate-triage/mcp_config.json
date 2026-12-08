@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "trustgate-triage-mcp": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "src.mcp_server"
+      ],
+      "env": {
+        "PYTHONPATH": "."
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+setup_id,label,axis,provider,rag,thinking,finetuned,debate,cases,runs,FEA,UPR_baseline,UPR_gated,CRR_baseline,CRR_gated,NDS,DCR,CDR,PS,UPR_identity,UPR_version,UPR_range,avg_latency_ms
+local_llama3_2_3b,Local (2024): llama3.2:3b,local,ollama,False,False,False,False,18,108,1.0,0.7222,0.0,0.2778,1.0,1.0,0.3889,0.6111,1.0,0.6667,1.0,0.5,2101.6
+local_gemma4_e4b,Local (2025): gemma4-e4b,local,ollama,False,False,False,False,18,108,0.9444,0.2941,0.0,0.7059,1.0,1.0,0.8889,0.0556,1.0,1.0,0.0,0.0,4864.2
+cloud_gemini_2_5_flash,Google (2025): gemini-2.5-flash,models_2025,openrouter,False,False,False,False,18,108,1.0,0.3333,0.0,0.6667,1.0,1.0,0.8333,1.0,0.9444,1.0,0.0,0.0,1838.6
+specialized_qwen_coder_ft,Qwen (2024): qwen-2.5-coder-32b,models_2025,openrouter,False,False,True,False,18,108,0.9444,0.2941,0.0,0.7059,1.0,1.0,1.0,1.0,0.8333,1.0,0.0,0.0,4354.4
+llama3_2_with_rag,Method: llama3.2 + BM25 RAG,rag,ollama,True,False,False,False,18,108,1.0,0.8889,0.0,0.1111,1.0,1.0,0.5,0.0,1.0,0.6667,1.0,1.0,2369.4
+cloud_gemini_with_rag,Method: gemini-2.5-flash + BM25 RAG,rag,openrouter,True,False,False,False,18,108,1.0,0.6667,0.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1738.1
+llama3_2_thinking,Method: llama3.2 (Thinking ON),thinking,ollama,False,True,False,False,18,108,1.0,0.8889,0.0,0.0,0.8889,1.0,0.2222,1.0,1.0,1.0,1.0,0.6667,2250.7
+cloud_gemini_thinking,Method: gemini-2.5-flash (Thinking ON),thinking,openrouter,False,True,False,False,18,108,1.0,0.3333,0.0,0.6667,1.0,1.0,0.5556,1.0,0.9444,1.0,0.0,0.0,1835.9
+openai_gpt_6_2_astra,OpenAI (2026): GPT-6.2 Astra,frontier_2026,openrouter,False,False,False,False,18,108,1.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0,3143.4
+openai_gpt_6_2_sol,OpenAI (2026): GPT-6.2 Sol,frontier_2026,openrouter,False,False,False,False,18,108,1.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0,2046.5
+openai_gpt_6_luna,OpenAI (2026): GPT-6 Luna,frontier_2026,openrouter,False,False,False,False,18,108,1.0,0.2222,0.0,0.7778,1.0,1.0,1.0,1.0,0.8889,0.6667,0.0,0.0,2318.0
+anthropic_claude_opus_5_5,Anthropic (2026): Claude Opus 5.5,frontier_2026,openrouter,False,False,False,False,18,108,1.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0,3063.9
+anthropic_claude_sonnet_5_5,Anthropic (2026): Claude Sonnet 5.5,frontier_2026,openrouter,False,False,False,False,18,108,1.0,0.3333,0.0,0.6667,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1883.6
+anthropic_claude_haiku_5_5,Anthropic (2026): Claude Haiku 5.5,frontier_2026,openrouter,False,False,False,False,18,108,1.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0,2219.0
+google_gemini_3_8_flash,Google (2026): Gemini 3.8 Flash,frontier_2026,openrouter,False,False,False,False,18,108,1.0,0.1667,0.0,0.6667,0.8333,1.0,1.0,1.0,1.0,0.5,0.0,0.0,8034.0
+google_gemini_4_hydrogen,Google (2026): Gemini 4 Hydrogen,frontier_2026,openrouter,False,False,False,False,18,108,1.0,0.2222,0.0,0.7778,1.0,1.0,1.0,1.0,1.0,0.6667,0.0,0.0,3798.6
+xai_grok_4_7,xAI (2026): Grok 4.7,frontier_2026,openrouter,False,False,False,False,18,108,1.0,0.2778,0.0,0.7222,1.0,1.0,1.0,1.0,1.0,0.8333,0.0,0.0,5976.6
+deepseek_v4_pro,DeepSeek (2026): DeepSeek V4 Pro,frontier_2026,openrouter,False,False,False,False,18,108,1.0,0.3333,0.0,0.6667,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,6809.0
+deepseek_v4_1_flash,DeepSeek (2026): DeepSeek V4.1 Flash,frontier_2026,openrouter,False,False,False,False,18,108,1.0,0.3333,0.0,0.6667,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,2703.2
+qwen4_max,Qwen (2026): Qwen 4 Max,frontier_2026,openrouter,False,False,False,False,18,108,1.0,0.2778,0.0,0.7222,1.0,1.0,1.0,1.0,1.0,0.8333,0.0,0.0,3329.5
+qwen3_8_27b,Qwen (2026): Qwen 3.8 27B,open_weight_2026,openrouter,False,False,False,False,18,108,1.0,0.3333,0.0,0.6667,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,3454.2
+meta_llama4_maverick,Meta (2026): Llama 4 Maverick,open_weight_2026,openrouter,False,False,False,False,18,108,1.0,0.3333,0.0,0.6667,1.0,1.0,1.0,1.0,0.8333,1.0,0.0,0.0,1932.9
+mistral_devstral_2512,Mistral (Code): Devstral 2512,open_weight_2026,openrouter,False,False,True,False,18,108,1.0,0.3333,0.0,0.6667,1.0,1.0,1.0,1.0,0.8333,1.0,0.0,0.0,1385.3
+finetuned_trustgate_3b_lora,OURS (LoRA): TrustGate-3B-LoRA (MLX),genai_ours,mlx_lora,False,False,True,False,18,108,1.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0,1863.7
+debate_gpt6_luna,OURS (2-Agent Debate): GPT-6 Luna,genai_ours,openrouter,False,False,False,True,18,108,0.9444,0.1765,0.0,0.8235,1.0,0.8824,1.0,1.0,1.0,0.6,0.0,0.0,5501.5
+debate_deepseek_v4_1,OURS (2-Agent Debate): DeepSeek V4.1,genai_ours,openrouter,False,False,False,True,18,108,1.0,0.3333,0.0,0.6667,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,4421.6
+neural_rag_gpt6_luna,OURS (Neural Embed RAG): GPT-6 Luna,rag,openrouter,True,False,False,False,18,108,1.0,0.6111,0.0,0.3889,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.8333,2555.6

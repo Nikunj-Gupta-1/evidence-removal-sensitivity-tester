@@ -1,0 +1,36 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "org.apache.logging.log4j:log4j-core"
+      },
+      "ranges": [
+        {
+          "events": [
+            {
+              "introduced": "2.0.0"
+            },
+            {
+              "fixed": "2.17.1"
+            }
+          ],
+          "type": "ECOSYSTEM"
+        }
+      ],
+      "versions": [
+        "2.14.1"
+      ]
+    }
+  ],
+  "database_specific": {
+    "severity": "Critical",
+    "snapshot_date": "2026-09-30"
+  },
+  "id": "GHSA-jfh8-c2jp-5v3q",
+  "modified": "2021-12-10T12:00:00Z",
+  "published": "2021-12-10T00:00:00Z",
+  "schema_version": "1.6.0",
+  "summary": "Security vulnerability in org.apache.logging.log4j:log4j-core",
+  "withdrawn": null
+}

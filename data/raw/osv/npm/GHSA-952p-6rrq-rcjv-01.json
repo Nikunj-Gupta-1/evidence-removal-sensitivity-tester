@@ -1,0 +1,36 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "jsonwebtoken-v1"
+      },
+      "ranges": [
+        {
+          "events": [
+            {
+              "introduced": "8.0.0"
+            },
+            {
+              "fixed": "9.0.6"
+            }
+          ],
+          "type": "ECOSYSTEM"
+        }
+      ],
+      "versions": [
+        "8.5.2"
+      ]
+    }
+  ],
+  "database_specific": {
+    "severity": "High",
+    "snapshot_date": "2026-09-30"
+  },
+  "id": "GHSA-952p-6rrq-rcjv-01",
+  "modified": "2022-12-22T12:00:00Z",
+  "published": "2022-12-22T00:00:00Z",
+  "schema_version": "1.6.0",
+  "summary": "Security vulnerability in jsonwebtoken-v1",
+  "withdrawn": null
+}

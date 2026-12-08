@@ -1,0 +1,36 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "pyyaml-v1"
+      },
+      "ranges": [
+        {
+          "events": [
+            {
+              "introduced": "5.0.0"
+            },
+            {
+              "fixed": "5.4.6"
+            }
+          ],
+          "type": "ECOSYSTEM"
+        }
+      ],
+      "versions": [
+        "5.3.2"
+      ]
+    }
+  ],
+  "database_specific": {
+    "severity": "Critical",
+    "snapshot_date": "2026-09-30"
+  },
+  "id": "GHSA-r9hx-vwmv-q579-01",
+  "modified": "2021-01-21T12:00:00Z",
+  "published": "2021-01-21T00:00:00Z",
+  "schema_version": "1.6.0",
+  "summary": "Security vulnerability in pyyaml-v1",
+  "withdrawn": null
+}

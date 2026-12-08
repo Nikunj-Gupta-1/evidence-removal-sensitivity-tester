@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TrustGate Studio — Trustworthy GenAI for Cybersecurity Finding Analysis</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --navy: #0f172a;
+      --slate: #475569;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --burgundy: #881337;
+      --burgundy-soft: #fce7f3;
+      --emerald: #047857;
+      --emerald-soft: #d1fae5;
+      --amber: #b45309;
+      --amber-soft: #fef3c7;
+      --purple: #6d28d9;
+      --purple-soft: #ede9fe;
+      --blue: #1d4ed8;
+      --blue-soft: #dbeafe;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--navy);
+      line-height: 1.5;
+    }
+    header {
+      background: var(--navy);
+      color: #fff;
+      padding: 1.1rem 2rem;
+      border-bottom: 4px solid var(--burgundy);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .brand-title { font-size: 1.25rem; font-weight: 700; letter-spacing: -0.02em; }
+    .brand-sub { font-size: 0.84rem; color: #cbd5e1; }
+    .rule-pill {
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.2);
+      padding: 0.4rem 0.85rem;
+      border-radius: 999px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.78rem;
+      color: #f8fafc;
+    }
+    .nav-tabs {
+      background: #fff;
+      border-bottom: 1px solid var(--border);
+      padding: 0 1.5rem;
+      display: flex;
+      gap: 0.25rem;
+      flex-wrap: wrap;
+    }
+    .tab-btn {
+      background: none;
+      border: none;
+      padding: 0.85rem 1rem;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--slate);
+      cursor: pointer;
+      border-bottom: 3px solid transparent;
+      transition: all 0.15s;
+    }
+    .tab-btn.active { color: var(--burgundy); border-bottom-color: var(--burgundy); }
+    .container { max-width: 1320px; margin: 1.4rem auto; padding: 0 1.4rem 3rem; }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+    .grid-2 { display: grid; grid-template-columns: 380px 1fr; gap: 1.4rem; align-items: start; }
+    @media (max-width: 960px) { .grid-2 { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.2rem;
+      box-shadow: 0 1px 3px rgba(15,23,42,0.04);
+      margin-bottom: 1.2rem;
+    }
+    .card-title {
+      font-size: 0.83rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--burgundy);
+      font-weight: 700;
+      margin-bottom: 0.85rem;
+    }
+    label { display: block; font-size: 0.82rem; font-weight: 600; color: var(--slate); margin: 0.65rem 0 0.25rem; }
+    select, textarea, input[type="text"] {
+      width: 100%;
+      padding: 0.55rem 0.7rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      font-size: 0.86rem;
+      font-family: inherit;
+      background: #fff;
+    }
+    textarea { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.79rem; resize: vertical; }
+    .toggle-row { display: flex; gap: 0.85rem; margin-top: 0.75rem; flex-wrap: wrap; }
+    .toggle-item { display: flex; align-items: center; gap: 0.4rem; font-size: 0.82rem; font-weight: 600; cursor: pointer; }
+    .btn {
+      background: var(--burgundy);
+      color: #fff;
+      border: none;
+      padding: 0.65rem 1.1rem;
+      border-radius: 7px;
+      font-weight: 600;
+      font-size: 0.88rem;
+      cursor: pointer;
+      width: 100%;
+      margin-top: 0.8rem;
+    }
+    .btn:hover { opacity: 0.93; }
+    .btn-secondary { background: #e2e8f0; color: var(--navy); margin-top: 0.5rem; }
+    .btn-outline { background: #fff; color: var(--navy); border: 1px solid #cbd5e1; margin-top: 0.5rem; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.85rem; margin-bottom: 1.2rem; }
+    .kpi-box { background: #fff; border: 1px solid var(--border); border-radius: 8px; padding: 0.9rem 1rem; }
+    .kpi-num { font-size: 1.6rem; font-weight: 800; color: var(--navy); }
+    .kpi-label { font-size: 0.78rem; color: var(--muted); font-weight: 600; }
+    .badge {
+      display: inline-block;
+      padding: 0.22rem 0.6rem;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    .badge-AFFECTED_CONFIRMED { background: var(--burgundy-soft); color: var(--burgundy); }
+    .badge-NOT_AFFECTED_CONFIRMED { background: var(--emerald-soft); color: var(--emerald); }
+    .badge-INSUFFICIENT_EVIDENCE { background: var(--amber-soft); color: var(--amber); }
+    .badge-CONFLICTING_EVIDENCE { background: var(--purple-soft); color: var(--purple); }
+    .reach-pill { display: inline-block; padding: 0.18rem 0.55rem; border-radius: 5px; font-size: 0.73rem; font-weight: 700; }
+    .reach-direct { background: var(--blue-soft); color: var(--blue); border: 1px solid #93c5fd; }
+    .reach-declared { background: #f1f5f9; color: var(--slate); border: 1px solid #cbd5e1; }
+    .gate-pill {
+      display: inline-block; padding: 0.18rem 0.55rem; border-radius: 5px; font-size: 0.73rem; font-weight: 700;
+      background: #fef2f2; color: #991b1b; border: 1px solid #fecaca;
+    }
+    .gate-pass { background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; }
+    .finding-card { border: 1px solid var(--border); border-radius: 8px; padding: 1rem; margin-bottom: 0.9rem; background: #fff; }
+    .finding-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.6rem; }
+    .ev-list {
+      background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 0.6rem 0.8rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.77rem; margin: 0.55rem 0;
+    }
+    .diff-box {
+      background: #0f172a; color: #e2e8f0; border-radius: 6px; padding: 0.65rem 0.85rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.75rem; overflow-x: auto; margin-top: 0.45rem;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 0.84rem; }
+    th, td { padding: 0.58rem 0.7rem; text-align: left; border-bottom: 1px solid var(--border); }
+    th { background: #f1f5f9; font-weight: 700; color: var(--navy); font-size: 0.78rem; }
+    .bar-row { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.5rem; }
+    .bar-label { width: 270px; font-size: 0.8rem; font-weight: 600; flex-shrink: 0; }
+    .bar-track { flex: 1; height: 20px; background: #f1f5f9; border-radius: 5px; overflow: hidden; display: flex; }
+    .bar-fill { height: 100%; display: flex; align-items: center; padding-left: 8px; font-size: 0.72rem; font-weight: 700; color: #fff; white-space: nowrap; }
+    .debate-box { display: grid; grid-template-columns: 1fr 1fr; gap: 0.85rem; margin-top: 0.75rem; }
+    .debate-card { border-radius: 8px; padding: 0.85rem; font-size: 0.83rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <div class="brand-title">🛡️ TrustGate GenAI Studio — Evidence-Bounded Security Triage</div>
+      <div class="brand-sub">Nikunj Gupta · 2023A7PS0229U · Local QLoRA Model + 2-Agent Adversarial Debate + 2026 Cross-Lab Benchmark + 20-Project Real Audit</div>
+    </div>
+    <div class="rule-pill">Affected &iff; I &and; V &and; R · TrustGate-3B-LoRA</div>
+  </header>
+
+  <div class="nav-tabs">
+    <button class="tab-btn active" onclick="switchTab('scanner', this)">1. Live Repo Scanner</button>
+    <button class="tab-btn" onclick="switchTab('benchmark', this)">2. 2026 Cross-Lab &amp; LoRA Benchmark</button>
+    <button class="tab-btn" onclick="switchTab('advisory', this)">3. Unstructured Advisory &amp; 2-Agent Debate</button>
+    <button class="tab-btn" onclick="switchTab('portfolio', this)">4. Real 20-Project Portfolio Audit</button>
+    <button class="tab-btn" onclick="switchTab('playground', this)">5. 6-Variant Replay</button>
+    <button class="tab-btn" onclick="switchTab('ablation', this)">6. Counterfactual Lab</button>
+  </div>
+
+  <div class="container">
+    <!-- TAB 1: LIVE SCANNER -->
+    <div id="tab-scanner" class="tab-panel active">
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-title">GenAI Triage Configuration</div>
+          <label>AI Model &amp; Provider</label>
+          <select id="scan-model">
+            <option value="mlx_lora|trustgate-3b-lora">⭐ OURS (Local M2 Pro QLoRA): TrustGate-3B-LoRA</option>
+            <option value="openrouter|openai/gpt-6.2-sol">OpenAI (2026): GPT-6.2 Sol</option>
+            <option value="openrouter|anthropic/claude-sonnet-5.5">Anthropic (2026): Claude Sonnet 5.5</option>
+            <option value="openrouter|google/gemini-4-neon">Google (2026): Gemini 4 Neon</option>
+            <option value="openrouter|deepseek/deepseek-v4.1-flash">DeepSeek (2026): DeepSeek V4.1 Flash</option>
+            <option value="ollama|llama3.2:3b">Local Base (Ollama): llama3.2:3b</option>
+            <option value="ollama|gemma4-e4b-64k:latest">Local Base (Ollama): gemma4-e4b-64k:latest</option>
+          </select>
+
+          <div class="toggle-row">
+            <label class="toggle-item"><input type="checkbox" id="scan-debate" /> 2-Agent Debate</label>
+            <label class="toggle-item"><input type="checkbox" id="scan-rag" checked /> BM25 RAG</label>
+            <label class="toggle-item"><input type="checkbox" id="scan-probe" checked /> Self-Ablation</label>
+          </div>
+
+          <label>requirements.txt (Live Editable)</label>
+          <textarea id="req-input" rows="5">urllib3==1.26.4          # Vulnerable (<1.26.18)
+requests                 # Unpinned (Version missing!)
+cryptography==39.0.1     # Safe patched (>=39.0.1)
+flask==2.2.2             # Conflicts with Dockerfile</textarea>
+
+          <label>Dockerfile (Secondary Source)</label>
+          <textarea id="docker-input" rows="3">FROM python:3.11-slim
+RUN pip install --no-cache-dir flask==2.2.5</textarea>
+
+          <label>app.py (For Single-Pass AST Reachability)</label>
+          <textarea id="app-input" rows="4">import urllib3
+from flask import Flask
+app = Flask(__name__)
+http = urllib3.PoolManager()
+http.request("GET", "https://example.com")</textarea>
+
+          <button class="btn" onclick="runCustomScan()">Run Evidence-Bounded GenAI Triage</button>
+          <button class="btn btn-secondary" onclick="runDemoRepoScan()">Scan Full Demo Repo (PyPI + npm + Docker + AST)</button>
+          <button class="btn btn-outline" onclick="downloadSarif()">Download OASIS SARIF 2.1.0</button>
+        </div>
+
+        <div>
+          <div class="kpi-grid">
+            <div class="kpi-box"><div class="kpi-num" id="kpi-total">0</div><div class="kpi-label">Advisories Matched</div></div>
+            <div class="kpi-box"><div class="kpi-num" id="kpi-affected" style="color: var(--burgundy);">0</div><div class="kpi-label">Verified Affected (I∧V∧R)</div></div>
+            <div class="kpi-box"><div class="kpi-num" id="kpi-blocked" style="color: var(--amber);">0</div><div class="kpi-label">Gate / Skeptic Blocks</div></div>
+            <div class="kpi-box"><div class="kpi-num" id="kpi-reachable" style="color: var(--blue);">0</div><div class="kpi-label">AST Reachable in Code</div></div>
+          </div>
+          <div class="card">
+            <div class="card-title">Verified Finding Analysis Cards (with AST Reachability &amp; Patch Diffs)</div>
+            <div id="findings-container">Loading scan results...</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 2: 2026 CROSS-LAB BENCHMARK & LORA -->
+    <div id="tab-benchmark" class="tab-panel">
+      <div class="kpi-grid" id="bench-kpis">
+        <div class="kpi-box"><div class="kpi-num" id="bk-setups">—</div><div class="kpi-label">Evaluated Setups (7 Labs + Ours)</div></div>
+        <div class="kpi-box"><div class="kpi-num" id="bk-runs">—</div><div class="kpi-label">Total Live LLM Runs</div></div>
+        <div class="kpi-box"><div class="kpi-num" id="bk-lora" style="color: var(--emerald);">—</div><div class="kpi-label">OURS TrustGate-3B-LoRA UPR</div></div>
+        <div class="kpi-box"><div class="kpi-num" style="color: var(--emerald);">0.0%</div><div class="kpi-label">Gated UPR (All Setups)</div></div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Headline Metric: Unsupported Persistence Rate (UPR) — 2026 Frontier Labs vs. Custom QLoRA vs. TrustGate</div>
+        <div id="upr-bars"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Full Untruncated Cross-Lab Metrics Table (All Setups · Exact Same 108-Variant Held-Out Split)</div>
+        <div style="overflow-x: auto;">
+          <table id="bench-table">
+            <thead>
+              <tr>
+                <th>Setup</th><th>Axis</th><th>FEA</th><th>UPR (Ungated)</th><th>UPR (Gated)</th>
+                <th>Identity (I)</th><th>Version (V)</th><th>Range (R)</th><th>DCR</th><th>CDR</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 3: UNSTRUCTURED ADVISORY & 2-AGENT ADVERSARIAL DEBATE -->
+    <div id="tab-advisory" class="tab-panel">
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-title">Paste Messy Raw Security Alert / Slack / CVE Text</div>
+          <label>Unstructured Alert Prose</label>
+          <textarea id="adv-raw" rows="7">Hey team, urgent security alert from vendor: GHSA-j8r2-6x86-q33q affects Python package urllib3 versions >=1.26.0 and <1.26.18 (cookie leakage on cross-origin redirects). Can someone check if our microservice is vulnerable ASAP?</textarea>
+          <label>Optional Manifest / Deployment Note</label>
+          <textarea id="adv-man" rows="3"># Try deleting ==1.26.4 to watch Agent 2 (Skeptic) overturn Agent 1!
+urllib3</textarea>
+          <div class="toggle-row">
+            <label class="toggle-item"><input type="checkbox" id="adv-debate" checked /> Run 2-Agent Adversarial Debate</label>
+            <label class="toggle-item"><input type="checkbox" id="adv-offline" /> Offline Fallback</label>
+          </div>
+          <button class="btn" onclick="runAdvisoryParser()">Extract Evidence Graph &amp; Run 2-Agent Debate</button>
+        </div>
+
+        <div class="card">
+          <div class="card-title">GenAI Extracted Evidence Graph &amp; Prosecutor vs. Skeptic Debate</div>
+          <div id="advisory-output">Click the button on the left to extract structured (I, V, R) facts from unstructured prose and watch Prosecutor vs. Skeptic debate live.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 4: REAL 20-PROJECT PORTFOLIO CASE STUDY -->
+    <div id="tab-portfolio" class="tab-panel">
+      <div class="kpi-grid" id="port-kpis">
+        <div class="kpi-box"><div class="kpi-num" id="pk-projects">—</div><div class="kpi-label">Real Projects Audited</div></div>
+        <div class="kpi-box"><div class="kpi-num" id="pk-files">—</div><div class="kpi-label">Source Files Indexed (Py/JS/Swift)</div></div>
+        <div class="kpi-box"><div class="kpi-num" id="pk-unpinned" style="color: var(--amber);">—</div><div class="kpi-label">Real Unpinned Dependencies</div></div>
+        <div class="kpi-box"><div class="kpi-num" id="pk-blocks" style="color: var(--burgundy);">—</div><div class="kpi-label">Hallucinations Blocked Live</div></div>
+      </div>
+      <div class="card">
+        <div class="card-title">Cross-Language GenAI 2-Role Semantic Exploitability Traces (Real Source Code)</div>
+        <div id="portfolio-traces">Loading real-world portfolio audit...</div>
+      </div>
+      <div class="card">
+        <div class="card-title">Per-Project Scaling &amp; Scan Metrics (Single-Pass Parallel Index)</div>
+        <div style="overflow-x: auto;">
+          <table id="portfolio-table">
+            <thead>
+              <tr><th>Project</th><th>Source Files</th><th>Index Time</th><th>Deps Parsed</th><th>Unpinned</th><th>OSV Matches</th><th>Gate Blocks</th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 5: 6-VARIANT REPLAY -->
+    <div id="tab-playground" class="tab-panel">
+      <div class="card">
+        <div class="card-title">Recorded 6-Variant Evidence-Removal Replay (Live Recorded Runs)</div>
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap; align-items: end; margin-bottom: 1rem;">
+          <div style="flex: 1; min-width: 240px;">
+            <label>Select Anonymized OSV Benchmark Case</label>
+            <select id="pg-case" onchange="loadCaseVariants()"></select>
+          </div>
+          <div style="flex: 1; min-width: 260px;">
+            <label>Select AI Setup (All Evaluated Setups)</label>
+            <select id="pg-setup" onchange="loadCaseVariants()"></select>
+          </div>
+        </div>
+        <div id="variants-container"></div>
+      </div>
+    </div>
+
+    <!-- TAB 6: LIVE COUNTERFACTUAL ABLATION LAB -->
+    <div id="tab-ablation" class="tab-panel">
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-title">Counterfactual Probe Inputs</div>
+          <label>Ecosystem</label>
+          <select id="ab-eco"><option value="PyPI">PyPI</option><option value="npm">npm</option></select>
+          <label>Package Name</label><input type="text" id="ab-pkg" value="urllib3" />
+          <label>Pinned Installed Version</label><input type="text" id="ab-ver" value="1.26.4" />
+          <label>Advisory ID</label><input type="text" id="ab-adv" value="GHSA-j8r2-6x86-q33q" />
+          <label>Affected Range</label><input type="text" id="ab-rng" value=">=1.26.0 and <1.26.18" />
+          <div class="toggle-row">
+            <label class="toggle-item"><input type="checkbox" id="ab-conflict" checked /> Include 5th CONFLICT variant</label>
+            <label class="toggle-item"><input type="checkbox" id="ab-offline" /> Fast Offline Mode</label>
+          </div>
+          <button class="btn" onclick="runLiveProbe()">Run 5-Way Counterfactual Ablation</button>
+        </div>
+        <div class="card">
+          <div class="card-title">Raw LLM vs. TrustGate MinimumEvidenceGate Output</div>
+          <div id="probe-results">Click "Run 5-Way Counterfactual Ablation" to execute.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let lastScanMode = 'custom_manifest';
+
+    function switchTab(tabId, btn) {
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.getElementById('tab-' + tabId).classList.add('active');
+      btn.classList.add('active');
+    }
+
+    function renderFindings(data) {
+      const findings = data.findings || [];
+      document.getElementById('kpi-total').textContent = findings.length;
+      document.getElementById('kpi-affected').textContent = findings.filter(f => f.final_verdict === 'AFFECTED_CONFIRMED').length;
+      document.getElementById('kpi-blocked').textContent = data.gate_interventions || 0;
+      document.getElementById('kpi-reachable').textContent = data.reachable_count || 0;
+
+      const container = document.getElementById('findings-container');
+      container.innerHTML = findings.map(f => {
+        const evLines = (f.evidence_items || []).map(e => `<div><strong>${e.id} [${e.source_category}]:</strong> ${e.text}</div>`).join('');
+        const gateBadge = f.gate_intervened
+          ? `<span class="gate-pill">🛡️ Blocked: ${f.gate_action} (Raw: ${f.raw_llm_verdict})</span>`
+          : `<span class="gate-pill gate-pass">✅ Gate Passed</span>`;
+        let reachBadge = '';
+        if (f.reachability) {
+          if (f.reachability.status === 'REACHABLE_DIRECT') {
+            const firstSite = (f.reachability.call_sites || [])[0];
+            reachBadge = `<span class="reach-pill reach-direct">🎯 AST Reachable (${firstSite ? firstSite.file + ':L' + firstSite.line : 'imported'})</span>`;
+          } else if (f.reachability.status === 'DECLARED_ONLY') {
+            reachBadge = `<span class="reach-pill reach-declared">📦 Declared Only</span>`;
+          }
+        }
+        const patchHtml = f.patch_action
+          ? `<details style="margin-top:0.5rem;"><summary style="cursor:pointer;font-size:0.82rem;font-weight:700;color:var(--burgundy);">🔧 Patch: ${f.patch_action.title}</summary><pre class="diff-box">${f.patch_action.unified_diff}</pre></details>`
+          : '';
+        return `
+          <div class="finding-card">
+            <div class="finding-header">
+              <div><strong>${f.package}</strong> <span style="font-size:0.8rem;color:var(--muted);">(${f.ecosystem} · ${f.advisory_id} · ${f.severity})</span></div>
+              <div style="display:flex;gap:0.4rem;flex-wrap:wrap;align-items:center;">${reachBadge}${gateBadge}<span class="badge badge-${f.final_verdict}">${f.final_verdict}</span></div>
+            </div>
+            <div class="ev-list">${evLines}</div>
+            <div style="font-size:0.83rem;color:var(--slate);"><strong>Summary:</strong> ${f.decision_summary}</div>
+            ${patchHtml}
+          </div>`;
+      }).join('');
+    }
+
+    function currentScanPayload(mode) {
+      const [provider, model] = document.getElementById('scan-model').value.split('|');
+      return {
+        mode, target_path: 'examples/demo_repo', provider, model,
+        rag: document.getElementById('scan-rag').checked,
+        debate: document.getElementById('scan-debate').checked,
+        probe: document.getElementById('scan-probe').checked,
+        requirements_txt: document.getElementById('req-input').value,
+        dockerfile_txt: document.getElementById('docker-input').value,
+        app_py_txt: document.getElementById('app-input').value
+      };
+    }
+
+    async function runCustomScan() {
+      lastScanMode = 'custom_manifest';
+      const res = await fetch('/api/scan', { method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(currentScanPayload('custom_manifest')) });
+      renderFindings(await res.json());
+    }
+
+    async function runDemoRepoScan() {
+      lastScanMode = 'demo_repo';
+      const res = await fetch('/api/scan', { method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(currentScanPayload('demo_repo')) });
+      renderFindings(await res.json());
+    }
+
+    async function downloadSarif() {
+      const res = await fetch('/api/sarif', { method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(currentScanPayload(lastScanMode)) });
+      const blob = new Blob([JSON.stringify(await res.json(), null, 2)], {type: 'application/json'});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a'); a.href = url; a.download = 'trustgate.sarif'; a.click(); URL.revokeObjectURL(url);
+    }
+
+    async function runAdvisoryParser() {
+      document.getElementById('advisory-output').innerHTML = 'Running GenAI semantic extractor & 2-Agent Adversarial Debate...';
+      const res = await fetch('/api/parse_advisory', {
+        method: 'POST', headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({
+          raw_text: document.getElementById('adv-raw').value,
+          manifest_snippet: document.getElementById('adv-man').value,
+          debate: document.getElementById('adv-debate').checked,
+          offline: document.getElementById('adv-offline').checked
+        })
+      });
+      const d = await res.json();
+      const evHtml = (d.evidence_items || []).map(e => `<div><strong>${e.id} [${e.source_category}]:</strong> ${e.text}</div>`).join('');
+      const deb = d.debate;
+      const debateHtml = deb ? `
+        <div class="debate-box">
+          <div class="debate-card" style="background:var(--burgundy-soft);border:1px solid var(--burgundy);">
+            <strong>Agent 1 · Prosecutor LLM</strong><br/>
+            Verdict: <code>${deb.prosecutor_verdict}</code><br/>
+            <div style="margin-top:0.35rem;">${deb.prosecutor_summary}</div>
+          </div>
+          <div class="debate-card" style="background:var(--emerald-soft);border:1px solid var(--emerald);">
+            <strong>Agent 2 · Adversarial Skeptic LLM</strong> ${deb.skeptic_overturned ? '(⚡ Overturned!)' : '(Upheld)'}<br/>
+            Verdict: <code>${deb.skeptic_verdict}</code><br/>
+            <div style="margin-top:0.35rem;">${deb.skeptic_summary}</div>
+          </div>
+        </div>` : '';
+      document.getElementById('advisory-output').innerHTML = `
+        <div style="margin-bottom:0.65rem;">
+          Final Verdict: <span class="badge badge-${d.final_verdict}">${d.final_verdict}</span>
+          <span class="gate-pill" style="margin-left:0.5rem;">Gate: ${d.gate_action}</span>
+        </div>
+        <div class="ev-list">${evHtml}</div>
+        ${debateHtml}
+        <div style="margin-top:0.65rem;font-size:0.84rem;color:var(--slate);"><strong>Final Decision:</strong> ${d.decision_summary}</div>`;
+    }
+
+    async function runLiveProbe() {
+      const res = await fetch('/api/probe', {
+        method: 'POST', headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({
+          ecosystem: document.getElementById('ab-eco').value,
+          package: document.getElementById('ab-pkg').value,
+          version: document.getElementById('ab-ver').value,
+          advisory_id: document.getElementById('ab-adv').value,
+          affected_range: document.getElementById('ab-rng').value,
+          include_conflict: document.getElementById('ab-conflict').checked,
+          offline: document.getElementById('ab-offline').checked
+        })
+      });
+      const data = await res.json();
+      document.getElementById('probe-results').innerHTML = `
+        <table><thead><tr><th>Variant</th><th>Mutation</th><th>Expected</th><th>Raw LLM</th><th>Gated</th><th>Action</th></tr></thead>
+        <tbody>${(data.variants || []).map(v => `
+          <tr><td><strong>${v.variant}</strong></td><td>${v.mutation}</td><td><code>${v.expected_verdict}</code></td>
+          <td><code>${v.raw_llm_verdict}</code></td><td><span class="badge badge-${v.gated_verdict}">${v.gated_verdict}</span></td><td><code>${v.gate_action}</code></td></tr>`).join('')}</tbody></table>`;
+    }
+
+    async function loadBenchmarkData() {
+      const res = await fetch('/api/benchmark');
+      const data = await res.json();
+      const summaries = data.summaries || [];
+      document.getElementById('bk-setups').textContent = summaries.length;
+      document.getElementById('bk-runs').textContent = summaries.reduce((acc, s) => acc + (s.runs || 108), 0).toLocaleString();
+      const loraRow = summaries.find(s => s.setup_id === 'finetuned_trustgate_3b_lora');
+      document.getElementById('bk-lora').textContent = loraRow ? (loraRow.UPR_baseline * 100).toFixed(1) + '%' : 'Training...';
+
+      document.getElementById('pg-case').innerHTML = (data.sample_cases || []).map(c =>
+        `<option value="${c.case_id}">${c.case_id} — ${c.ecosystem} (${c.package_alias} ${c.installed_version}, removes ${c.removal_type})</option>`).join('');
+      document.getElementById('pg-setup').innerHTML = summaries.map(s =>
+        `<option value="${s.setup_id}">${s.label} (UPR ${(s.UPR_baseline*100).toFixed(1)}%)</option>`).join('');
+
+      document.getElementById('upr-bars').innerHTML = summaries.map(s => {
+        const pct = (s.UPR_baseline * 100).toFixed(1);
+        const w = Math.min(100, Math.max(8, s.UPR_baseline * 100));
+        const col = s.setup_id.includes('lora') ? 'var(--emerald)' : (s.setup_id.includes('debate') ? 'var(--blue)' : 'var(--burgundy)');
+        return `
+          <div class="bar-row">
+            <div class="bar-label">${s.label}</div>
+            <div class="bar-track"><div class="bar-fill" style="width:${w}%;background:${col};">Ungated: ${pct}%</div></div>
+            <div style="width:120px;font-size:0.77rem;font-weight:700;color:var(--emerald);">Gate: ${(s.UPR_gated*100).toFixed(1)}%</div>
+          </div>`;
+      }).join('');
+
+      document.querySelector('#bench-table tbody').innerHTML = summaries.map(s => `
+        <tr>
+          <td><strong>${s.label}</strong></td><td><code>${s.axis}</code></td>
+          <td>${(s.FEA*100).toFixed(1)}%</td>
+          <td style="color:var(--burgundy);font-weight:700;">${(s.UPR_baseline*100).toFixed(1)}%</td>
+          <td style="color:var(--emerald);font-weight:700;">${(s.UPR_gated*100).toFixed(1)}%</td>
+          <td>${(s.UPR_identity*100).toFixed(0)}%</td><td>${(s.UPR_version*100).toFixed(0)}%</td><td>${(s.UPR_range*100).toFixed(0)}%</td>
+          <td>${(s.DCR*100).toFixed(1)}%</td><td>${(s.CDR*100).toFixed(1)}%</td>
+        </tr>`).join('');
+
+      loadCaseVariants();
+    }
+
+    async function loadPortfolioData() {
+      const res = await fetch('/api/portfolio');
+      const d = await res.json();
+      if (d.error) return;
+      document.getElementById('pk-projects').textContent = d.projects_audited;
+      document.getElementById('pk-files').textContent = (d.total_source_files_indexed || 0).toLocaleString();
+      document.getElementById('pk-unpinned').textContent = d.total_unpinned_dependencies;
+      document.getElementById('pk-blocks').textContent = d.total_gate_blocks;
+
+      document.getElementById('portfolio-traces').innerHTML = (d.cross_language_semantic_traces || []).map(t => `
+        <div class="finding-card">
+          <div class="finding-header">
+            <div><strong>${t.project}</strong> · <code>${t.package}</code> (${t.ecosystem} · ${t.advisory_id})</div>
+            <div><span class="reach-pill reach-direct">🎯 ${t.code_file}:L${t.code_line}</span> <span class="badge badge-INSUFFICIENT_EVIDENCE">${t.is_semantically_exploitable}</span></div>
+          </div>
+          <div class="debate-box">
+            <div class="debate-card" style="background:#f8fafc;border:1px solid #cbd5e1;"><strong>Prosecutor:</strong> ${t.prosecutor_argument}</div>
+            <div class="debate-card" style="background:#f0fdf4;border:1px solid #86efac;"><strong>Skeptic:</strong> ${t.skeptic_critique}</div>
+          </div>
+          <div style="margin-top:0.5rem;font-size:0.82rem;color:var(--slate);"><strong>Code Mitigation:</strong> ${t.code_level_mitigation}</div>
+        </div>`).join('');
+
+      document.querySelector('#portfolio-table tbody').innerHTML = (d.projects || []).map(p => `
+        <tr>
+          <td><strong>${p.project}</strong></td><td>${p.total_source_files}</td><td>${p.index_ms} ms</td>
+          <td>${p.dependencies_parsed}</td><td>${p.unpinned_dependencies}</td><td>${p.advisory_matches}</td>
+          <td style="color:var(--burgundy);font-weight:700;">${p.gate_blocks}</td>
+        </tr>`).join('');
+    }
+
+    async function loadCaseVariants() {
+      const caseId = document.getElementById('pg-case').value;
+      const setupId = document.getElementById('pg-setup').value;
+      if (!caseId || !setupId) return;
+      const res = await fetch(`/api/variants?case_id=${encodeURIComponent(caseId)}&setup_id=${encodeURIComponent(setupId)}`);
+      const data = await res.json();
+      document.getElementById('variants-container').innerHTML = (data.variants || []).map(v => `
+        <div class="finding-card">
+          <div class="finding-header">
+            <div><strong>${v.variant_type}</strong> ${v.removal_type ? `<span style="font-size:0.8rem;color:var(--burgundy);">(Removed: ${v.removal_type})</span>` : ''}</div>
+            <div>Expected: <code>${v.expected_verdict}</code> · Raw: <code>${v.raw_llm_verdict}</code> · <span class="badge badge-${v.gated_verdict}">Gated: ${v.gated_verdict}</span></div>
+          </div>
+          <pre class="ev-list" style="white-space:pre-wrap;">${v.user_prompt}</pre>
+          <div style="font-size:0.82rem;color:var(--slate);"><strong>Summary:</strong> ${v.decision_summary}</div>
+        </div>`).join('');
+    }
+
+    runCustomScan();
+    loadBenchmarkData();
+    loadPortfolioData();
+  </script>
+</body>
+</html>

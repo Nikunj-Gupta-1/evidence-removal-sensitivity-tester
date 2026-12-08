@@ -1,0 +1,36 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "minimist-v1"
+      },
+      "ranges": [
+        {
+          "events": [
+            {
+              "introduced": "1.0.0"
+            },
+            {
+              "fixed": "1.2.12"
+            }
+          ],
+          "type": "ECOSYSTEM"
+        }
+      ],
+      "versions": [
+        "1.2.6"
+      ]
+    }
+  ],
+  "database_specific": {
+    "severity": "Critical",
+    "snapshot_date": "2026-09-30"
+  },
+  "id": "GHSA-29mw-wpgm-hmr9-01",
+  "modified": "2022-03-17T12:00:00Z",
+  "published": "2022-03-17T00:00:00Z",
+  "schema_version": "1.6.0",
+  "summary": "Security vulnerability in minimist-v1",
+  "withdrawn": null
+}

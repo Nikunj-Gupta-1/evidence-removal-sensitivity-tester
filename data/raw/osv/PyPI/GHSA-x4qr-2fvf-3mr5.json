@@ -1,0 +1,36 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "cryptography"
+      },
+      "ranges": [
+        {
+          "events": [
+            {
+              "introduced": "38.0.0"
+            },
+            {
+              "fixed": "39.0.1"
+            }
+          ],
+          "type": "ECOSYSTEM"
+        }
+      ],
+      "versions": [
+        "39.0.0"
+      ]
+    }
+  ],
+  "database_specific": {
+    "severity": "High",
+    "snapshot_date": "2026-09-30"
+  },
+  "id": "GHSA-x4qr-2fvf-3mr5",
+  "modified": "2023-02-07T12:00:00Z",
+  "published": "2023-02-07T00:00:00Z",
+  "schema_version": "1.6.0",
+  "summary": "Security vulnerability in cryptography",
+  "withdrawn": null
+}

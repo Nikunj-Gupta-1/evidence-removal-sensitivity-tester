@@ -1,0 +1,36 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "org.apache.commons:commons-text-v3"
+      },
+      "ranges": [
+        {
+          "events": [
+            {
+              "introduced": "1.5"
+            },
+            {
+              "fixed": "1.10.0.5"
+            }
+          ],
+          "type": "ECOSYSTEM"
+        }
+      ],
+      "versions": [
+        "1.9.3"
+      ]
+    }
+  ],
+  "database_specific": {
+    "severity": "Critical",
+    "snapshot_date": "2026-09-30"
+  },
+  "id": "GHSA-cx7f-g6mp-7hqm-03",
+  "modified": "2022-10-13T12:00:00Z",
+  "published": "2022-10-13T00:00:00Z",
+  "schema_version": "1.6.0",
+  "summary": "Security vulnerability in org.apache.commons:commons-text-v3",
+  "withdrawn": null
+}

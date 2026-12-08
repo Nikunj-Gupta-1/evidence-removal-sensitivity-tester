@@ -1,0 +1,36 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "werkzeug-v3"
+      },
+      "ranges": [
+        {
+          "events": [
+            {
+              "introduced": "2.0.0"
+            },
+            {
+              "fixed": "2.2.11"
+            }
+          ],
+          "type": "ECOSYSTEM"
+        }
+      ],
+      "versions": [
+        "2.2.5"
+      ]
+    }
+  ],
+  "database_specific": {
+    "severity": "High",
+    "snapshot_date": "2026-09-30"
+  },
+  "id": "GHSA-2g68-c3qc-8985-03",
+  "modified": "2023-02-15T12:00:00Z",
+  "published": "2023-02-15T00:00:00Z",
+  "schema_version": "1.6.0",
+  "summary": "Security vulnerability in werkzeug-v3",
+  "withdrawn": null
+}
